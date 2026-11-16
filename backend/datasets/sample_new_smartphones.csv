@@ -1,0 +1,401 @@
+brand,model,ram_gb,storage_gb,processor,lithography_nm,screen_size_inches,battery_mah,camera_primary_mp,has_5g,launch_msrp
+Apple,iPhone 16 Pro Max,8,128,Apple A18 Pro,3,6.8,3500,48,1,142500
+Apple,iPhone 16 Pro Max,8,256,Apple A18,3,6.8,3500,48,1,149400
+Apple,iPhone 16 Pro Max,8,512,Apple A18 Pro,3,6.8,4685,48,1,166100
+Apple,iPhone 16 Pro Max,12,128,Apple A18 Pro,3,6.8,4685,48,1,157100
+Apple,iPhone 16 Pro Max,12,256,Apple A18 Pro,3,6.8,3500,48,1,163200
+Apple,iPhone 16 Pro Max,12,512,Apple A18,3,6.8,3500,48,1,179900
+Apple,iPhone 16 Pro Max,12,1024,Apple A18 Pro,3,6.8,4685,48,1,208700
+Apple,iPhone 16 Pro Max,16,256,Apple A16 Bionic,3,6.8,3500,48,1,178700
+Apple,iPhone 16 Pro Max,16,512,Apple A17 Pro,3,6.8,3500,48,1,192500
+Apple,iPhone 16 Pro Max,16,1024,Apple A16 Bionic,3,6.8,4400,48,1,223000
+Apple,iPhone 16 Pro,8,128,Apple A18,3,6.8,3500,48,1,142700
+Apple,iPhone 16 Pro,8,256,Apple A18 Pro,3,6.8,3500,48,1,150400
+Apple,iPhone 16 Pro,8,512,Apple A18 Pro,3,6.8,4400,48,1,165300
+Apple,iPhone 16 Pro,12,128,Apple A17 Pro,3,6.8,3500,48,1,158400
+Apple,iPhone 16 Pro,12,256,Apple A16 Bionic,3,6.8,4685,48,1,163400
+Apple,iPhone 16 Pro,12,512,Apple A16 Bionic,3,6.8,3500,48,1,180100
+Apple,iPhone 16 Pro,12,1024,Apple A17 Pro,3,6.8,4685,48,1,210400
+Apple,iPhone 16 Pro,16,256,Apple A17 Pro,3,6.8,4685,48,1,177700
+Apple,iPhone 16 Pro,16,512,Apple A18 Pro,3,6.8,3500,48,1,194600
+Apple,iPhone 16 Pro,16,1024,Apple A18,3,6.8,4400,48,1,222200
+Apple,iPhone 16 Plus,8,128,Apple A18,3,6.36,3500,48,1,107900
+Apple,iPhone 16 Plus,8,256,Apple A17 Pro,3,6.36,4400,48,1,116500
+Apple,iPhone 16 Plus,8,512,Apple A17 Pro,3,6.36,3500,48,1,130400
+Apple,iPhone 16 Plus,12,128,Apple A17 Pro,3,6.36,3500,48,1,123100
+Apple,iPhone 16 Plus,12,256,Apple A17 Pro,3,6.36,4685,48,1,130700
+Apple,iPhone 16 Plus,12,512,Apple A18 Pro,3,6.36,4685,48,1,145500
+Apple,iPhone 16 Plus,12,1024,Apple A18,3,6.36,4685,48,1,175900
+Apple,iPhone 16 Plus,16,256,Apple A18,3,6.36,3500,48,1,143800
+Apple,iPhone 16 Plus,16,512,Apple A16 Bionic,3,6.36,4400,48,1,159500
+Apple,iPhone 16 Plus,16,1024,Apple A18,3,6.36,4685,48,1,188200
+Apple,iPhone 16,8,128,Apple A18 Pro,3,6.36,3500,48,1,106500
+Apple,iPhone 16,8,256,Apple A17 Pro,3,6.36,4400,48,1,115000
+Apple,iPhone 16,8,512,Apple A18 Pro,3,6.36,3500,48,1,131200
+Apple,iPhone 16,12,128,Apple A17 Pro,3,6.36,3500,48,1,123000
+Apple,iPhone 16,12,256,Apple A16 Bionic,3,6.36,4400,48,1,130500
+Apple,iPhone 16,12,512,Apple A16 Bionic,3,6.36,3500,48,1,143900
+Apple,iPhone 16,12,1024,Apple A18,3,6.36,3500,48,1,175200
+Apple,iPhone 16,16,256,Apple A17 Pro,3,6.36,4685,48,1,144300
+Apple,iPhone 16,16,512,Apple A16 Bionic,3,6.36,4685,48,1,158500
+Apple,iPhone 16,16,1024,Apple A17 Pro,3,6.36,3500,48,1,187400
+Apple,iPhone 15 Pro Max,8,128,Apple A16 Bionic,3,6.8,3500,48,1,141600
+Apple,iPhone 15 Pro Max,8,256,Apple A18 Pro,3,6.8,3500,48,1,151400
+Apple,iPhone 15 Pro Max,8,512,Apple A18,3,6.8,4685,48,1,165600
+Apple,iPhone 15 Pro Max,12,128,Apple A18 Pro,3,6.8,4400,48,1,156900
+Apple,iPhone 15 Pro Max,12,256,Apple A16 Bionic,3,6.8,4685,48,1,163900
+Apple,iPhone 15 Pro Max,12,512,Apple A18 Pro,3,6.8,4685,48,1,180800
+Apple,iPhone 15 Pro Max,12,1024,Apple A18 Pro,3,6.8,4685,48,1,210100
+Apple,iPhone 15 Pro Max,16,256,Apple A17 Pro,3,6.8,4685,48,1,178300
+Apple,iPhone 15 Pro Max,16,512,Apple A18 Pro,3,6.8,4400,48,1,193600
+Apple,iPhone 15 Pro Max,16,1024,Apple A18,3,6.8,4400,48,1,221900
+Apple,iPhone 15 Pro,8,128,Apple A17 Pro,3,6.8,4685,48,1,142100
+Apple,iPhone 15 Pro,8,256,Apple A18 Pro,3,6.8,4685,48,1,150100
+Apple,iPhone 15 Pro,8,512,Apple A18,3,6.8,3500,48,1,165400
+Apple,iPhone 15 Pro,12,128,Apple A18,3,6.8,4685,48,1,157500
+Apple,iPhone 15 Pro,12,256,Apple A18 Pro,3,6.8,4685,48,1,164200
+Apple,iPhone 15 Pro,12,512,Apple A16 Bionic,3,6.8,3500,48,1,178300
+Apple,iPhone 15 Pro,12,1024,Apple A17 Pro,3,6.8,4400,48,1,208800
+Apple,iPhone 15 Pro,16,256,Apple A18 Pro,3,6.8,3500,48,1,179200
+Apple,iPhone 15 Pro,16,512,Apple A18 Pro,3,6.8,3500,48,1,194900
+Apple,iPhone 15 Pro,16,1024,Apple A16 Bionic,3,6.8,3500,48,1,224000
+Apple,iPhone 15,8,128,Apple A18,3,6.36,3500,48,1,109100
+Apple,iPhone 15,8,256,Apple A16 Bionic,3,6.36,4685,48,1,114500
+Apple,iPhone 15,8,512,Apple A17 Pro,3,6.36,4685,48,1,131300
+Apple,iPhone 15,12,128,Apple A16 Bionic,3,6.36,3500,48,1,122600
+Apple,iPhone 15,12,256,Apple A18,3,6.36,4685,48,1,129100
+Apple,iPhone 15,12,512,Apple A16 Bionic,3,6.36,4685,48,1,145500
+Apple,iPhone 15,12,1024,Apple A17 Pro,3,6.36,4400,48,1,175000
+Apple,iPhone 15,16,256,Apple A16 Bionic,3,6.36,3500,48,1,142900
+Apple,iPhone 15,16,512,Apple A18,3,6.36,3500,48,1,158200
+Apple,iPhone 15,16,1024,Apple A18 Pro,3,6.36,4685,48,1,189100
+Apple,iPhone 14,8,128,Apple A18,3,6.36,4685,48,1,107300
+Apple,iPhone 14,8,256,Apple A18 Pro,3,6.36,3500,48,1,116800
+Apple,iPhone 14,8,512,Apple A18 Pro,3,6.36,3500,48,1,129100
+Apple,iPhone 14,12,128,Apple A18 Pro,3,6.36,4400,48,1,120700
+Apple,iPhone 14,12,256,Apple A18,3,6.36,4400,48,1,130600
+Apple,iPhone 14,12,512,Apple A16 Bionic,3,6.36,3500,48,1,145100
+Apple,iPhone 14,12,1024,Apple A18,3,6.36,4685,48,1,175200
+Apple,iPhone 14,16,256,Apple A16 Bionic,3,6.36,3500,48,1,143800
+Apple,iPhone 14,16,512,Apple A16 Bionic,3,6.36,3500,48,1,157300
+Apple,iPhone 14,16,1024,Apple A18 Pro,3,6.36,4685,48,1,188600
+Samsung,Galaxy S25 Ultra,8,128,Exynos 2400,3,6.8,5400,200,1,85600
+Samsung,Galaxy S25 Ultra,8,256,Exynos 1480,3,6.8,4500,200,1,94200
+Samsung,Galaxy S25 Ultra,8,512,Snapdragon 8 Elite,3,6.8,4500,200,1,108000
+Samsung,Galaxy S25 Ultra,12,128,Exynos 2400,3,6.8,4500,200,1,98900
+Samsung,Galaxy S25 Ultra,12,256,Snapdragon 8 Gen 3,3,6.8,4800,200,1,107600
+Samsung,Galaxy S25 Ultra,12,512,Exynos 1480,3,6.8,4800,200,1,122100
+Samsung,Galaxy S25 Ultra,12,1024,Snapdragon 8 Gen 3,3,6.8,5000,200,1,152300
+Samsung,Galaxy S25 Ultra,16,256,Snapdragon 8 Gen 3,3,6.8,4500,200,1,121200
+Samsung,Galaxy S25 Ultra,16,512,Snapdragon 8 Elite,3,6.8,4500,200,1,137100
+Samsung,Galaxy S25 Ultra,16,1024,Snapdragon 8 Elite,3,6.8,4500,200,1,165400
+Samsung,Galaxy S25+,8,128,Snapdragon 8 Gen 3,3,6.36,5400,50,1,50900
+Samsung,Galaxy S25+,8,256,Exynos 1480,3,6.36,4800,50,1,58000
+Samsung,Galaxy S25+,8,512,Snapdragon 8 Elite,3,6.36,4800,50,1,73000
+Samsung,Galaxy S25+,12,128,Snapdragon 8 Elite,3,6.36,5400,50,1,64000
+Samsung,Galaxy S25+,12,256,Exynos 1480,3,6.36,5000,50,1,72100
+Samsung,Galaxy S25+,12,512,Exynos 1480,3,6.36,4800,50,1,86200
+Samsung,Galaxy S25+,12,1024,Exynos 2400,3,6.36,4800,50,1,115600
+Samsung,Galaxy S25+,16,256,Snapdragon 8 Elite,3,6.36,5000,50,1,84600
+Samsung,Galaxy S25+,16,512,Snapdragon 8 Elite,3,6.36,6000,50,1,101400
+Samsung,Galaxy S25+,16,1024,Snapdragon 8 Gen 3,3,6.36,4500,50,1,131500
+Samsung,Galaxy S25,8,128,Snapdragon 8 Elite,3,6.36,4800,50,1,49200
+Samsung,Galaxy S25,8,256,Snapdragon 8 Elite,3,6.36,4800,50,1,58100
+Samsung,Galaxy S25,8,512,Snapdragon 8 Elite,3,6.36,6000,50,1,72400
+Samsung,Galaxy S25,12,128,Snapdragon 8 Elite,3,6.36,6000,50,1,63200
+Samsung,Galaxy S25,12,256,Exynos 1480,3,6.36,6000,50,1,72700
+Samsung,Galaxy S25,12,512,Exynos 2400,3,6.36,5000,50,1,86200
+Samsung,Galaxy S25,12,1024,Exynos 2400,3,6.36,4800,50,1,116500
+Samsung,Galaxy S25,16,256,Exynos 1480,3,6.36,4800,50,1,87200
+Samsung,Galaxy S25,16,512,Exynos 2400,3,6.36,5400,50,1,100700
+Samsung,Galaxy S25,16,1024,Snapdragon 8 Elite,3,6.36,4500,50,1,131300
+Samsung,Galaxy S24 Ultra,8,128,Snapdragon 8 Elite,3,6.8,4500,200,1,86100
+Samsung,Galaxy S24 Ultra,8,256,Snapdragon 8 Gen 3,3,6.8,6000,200,1,92500
+Samsung,Galaxy S24 Ultra,8,512,Snapdragon 8 Gen 3,3,6.8,5000,200,1,106700
+Samsung,Galaxy S24 Ultra,12,128,Snapdragon 8 Gen 3,3,6.8,5000,200,1,99100
+Samsung,Galaxy S24 Ultra,12,256,Snapdragon 8 Gen 3,3,6.8,5400,200,1,107600
+Samsung,Galaxy S24 Ultra,12,512,Exynos 2400,3,6.8,6000,200,1,123100
+Samsung,Galaxy S24 Ultra,12,1024,Snapdragon 8 Elite,3,6.8,6000,200,1,151600
+Samsung,Galaxy S24 Ultra,16,256,Snapdragon 8 Elite,3,6.8,4800,200,1,120500
+Samsung,Galaxy S24 Ultra,16,512,Snapdragon 8 Elite,3,6.8,4500,200,1,136700
+Samsung,Galaxy S24 Ultra,16,1024,Snapdragon 8 Gen 3,3,6.8,5000,200,1,165600
+Samsung,Galaxy S24+,8,128,Snapdragon 8 Gen 3,3,6.36,5000,50,1,49700
+Samsung,Galaxy S24+,8,256,Exynos 2400,3,6.36,6000,50,1,58400
+Samsung,Galaxy S24+,8,512,Exynos 2400,3,6.36,4500,50,1,71800
+Samsung,Galaxy S24+,12,128,Exynos 1480,3,6.36,5000,50,1,63100
+Samsung,Galaxy S24+,12,256,Snapdragon 8 Elite,3,6.36,5000,50,1,70900
+Samsung,Galaxy S24+,12,512,Exynos 2400,3,6.36,4800,50,1,87200
+Samsung,Galaxy S24+,12,1024,Exynos 1480,3,6.36,6000,50,1,115400
+Samsung,Galaxy S24+,16,256,Snapdragon 8 Elite,3,6.36,4500,50,1,87200
+Samsung,Galaxy S24+,16,512,Snapdragon 8 Gen 3,3,6.36,6000,50,1,99500
+Samsung,Galaxy S24+,16,1024,Exynos 2400,3,6.36,6000,50,1,131700
+Samsung,Galaxy S24,8,128,Snapdragon 8 Gen 3,3,6.36,5400,50,1,49400
+Samsung,Galaxy S24,8,256,Snapdragon 8 Elite,3,6.36,5000,50,1,57900
+Samsung,Galaxy S24,8,512,Snapdragon 8 Elite,3,6.36,5000,50,1,72300
+Samsung,Galaxy S24,12,128,Snapdragon 8 Gen 3,3,6.36,4500,50,1,64300
+Samsung,Galaxy S24,12,256,Exynos 1480,3,6.36,6000,50,1,71000
+Samsung,Galaxy S24,12,512,Snapdragon 8 Gen 3,3,6.36,4800,50,1,86100
+Samsung,Galaxy S24,12,1024,Exynos 1480,3,6.36,4500,50,1,116100
+Samsung,Galaxy S24,16,256,Exynos 2400,3,6.36,5400,50,1,87100
+Samsung,Galaxy S24,16,512,Snapdragon 8 Gen 3,3,6.36,5000,50,1,100100
+Samsung,Galaxy S24,16,1024,Snapdragon 8 Elite,3,6.36,5400,50,1,129600
+Samsung,Galaxy Z Fold 6,8,128,Exynos 1480,3,6.8,4800,50,1,84700
+Samsung,Galaxy Z Fold 6,8,256,Exynos 1480,3,6.8,5000,50,1,92600
+Samsung,Galaxy Z Fold 6,8,512,Snapdragon 8 Gen 3,3,6.8,4800,50,1,106500
+Samsung,Galaxy Z Fold 6,12,128,Snapdragon 8 Gen 3,3,6.8,5400,50,1,99200
+Samsung,Galaxy Z Fold 6,12,256,Exynos 2400,3,6.8,4500,50,1,106500
+Samsung,Galaxy Z Fold 6,12,512,Exynos 2400,3,6.8,6000,50,1,122000
+Samsung,Galaxy Z Fold 6,12,1024,Exynos 2400,3,6.8,4500,50,1,150900
+Samsung,Galaxy Z Fold 6,16,256,Exynos 2400,3,6.8,4800,50,1,121800
+Samsung,Galaxy Z Fold 6,16,512,Exynos 2400,3,6.8,4500,50,1,134800
+Samsung,Galaxy Z Fold 6,16,1024,Exynos 1480,3,6.8,5000,50,1,167400
+Samsung,Galaxy Z Flip 6,8,128,Exynos 2400,3,6.36,5400,50,1,51400
+Samsung,Galaxy Z Flip 6,8,256,Snapdragon 8 Elite,3,6.36,5400,50,1,58800
+Samsung,Galaxy Z Flip 6,8,512,Snapdragon 8 Gen 3,3,6.36,5000,50,1,71600
+Samsung,Galaxy Z Flip 6,12,128,Exynos 1480,3,6.36,4500,50,1,65000
+Samsung,Galaxy Z Flip 6,12,256,Snapdragon 8 Gen 3,3,6.36,5000,50,1,72200
+Samsung,Galaxy Z Flip 6,12,512,Snapdragon 8 Elite,3,6.36,5000,50,1,88000
+Samsung,Galaxy Z Flip 6,12,1024,Exynos 2400,3,6.36,4500,50,1,118300
+Samsung,Galaxy Z Flip 6,16,256,Exynos 2400,3,6.36,6000,50,1,85700
+Samsung,Galaxy Z Flip 6,16,512,Exynos 1480,3,6.36,5000,50,1,101000
+Samsung,Galaxy Z Flip 6,16,1024,Exynos 2400,3,6.36,6000,50,1,129900
+Samsung,Galaxy A55,8,128,Snapdragon 8 Gen 3,3,6.36,5400,50,1,51600
+Samsung,Galaxy A55,8,256,Exynos 1480,3,6.36,4800,50,1,58900
+Samsung,Galaxy A55,8,512,Exynos 2400,3,6.36,5400,50,1,73600
+Samsung,Galaxy A55,12,128,Snapdragon 8 Elite,3,6.36,5000,50,1,64100
+Samsung,Galaxy A55,12,256,Snapdragon 8 Gen 3,3,6.36,5400,50,1,72800
+Samsung,Galaxy A55,12,512,Exynos 2400,3,6.36,5400,50,1,87200
+Samsung,Galaxy A55,12,1024,Exynos 1480,3,6.36,4800,50,1,117500
+Samsung,Galaxy A55,16,256,Exynos 1480,3,6.36,4800,50,1,87100
+Samsung,Galaxy A55,16,512,Snapdragon 8 Elite,3,6.36,5000,50,1,101500
+Samsung,Galaxy A55,16,1024,Exynos 2400,3,6.36,4500,50,1,130400
+OnePlus,OnePlus 13,8,128,Snapdragon 8 Gen 2,3,6.36,4800,50,1,34000
+OnePlus,OnePlus 13,8,256,Snapdragon 8 Gen 3,3,6.36,4500,50,1,40800
+OnePlus,OnePlus 13,8,512,Snapdragon 8 Gen 3,3,6.36,5400,50,1,58200
+OnePlus,OnePlus 13,12,128,Snapdragon 8 Elite,3,6.36,5400,50,1,48800
+OnePlus,OnePlus 13,12,256,Snapdragon 8 Gen 3,3,6.36,5400,50,1,56700
+OnePlus,OnePlus 13,12,512,Snapdragon 7+ Gen 3,3,6.36,4800,50,1,70300
+OnePlus,OnePlus 13,12,1024,Snapdragon 8 Elite,3,6.36,4500,50,1,101400
+OnePlus,OnePlus 13,16,256,Snapdragon 8 Gen 3,3,6.36,4800,50,1,71500
+OnePlus,OnePlus 13,16,512,Snapdragon 7+ Gen 3,3,6.36,4500,50,1,85900
+OnePlus,OnePlus 13,16,1024,Snapdragon 8 Gen 3,3,6.36,4500,50,1,115500
+OnePlus,OnePlus 12,8,128,Snapdragon 8 Gen 3,3,6.36,5400,50,1,35900
+OnePlus,OnePlus 12,8,256,Snapdragon 8 Gen 2,3,6.36,5400,50,1,43200
+OnePlus,OnePlus 12,8,512,Snapdragon 7+ Gen 3,3,6.36,6000,50,1,57500
+OnePlus,OnePlus 12,12,128,Snapdragon 8 Gen 3,3,6.36,5400,50,1,49000
+OnePlus,OnePlus 12,12,256,Snapdragon 8 Gen 2,3,6.36,4800,50,1,57300
+OnePlus,OnePlus 12,12,512,Snapdragon 8 Gen 2,3,6.36,6000,50,1,71600
+OnePlus,OnePlus 12,12,1024,Snapdragon 8 Gen 3,3,6.36,5000,50,1,101400
+OnePlus,OnePlus 12,16,256,Snapdragon 8 Elite,3,6.36,5000,50,1,69600
+OnePlus,OnePlus 12,16,512,Snapdragon 8 Gen 2,3,6.36,5000,50,1,85000
+OnePlus,OnePlus 12,16,1024,Snapdragon 8 Elite,3,6.36,4800,50,1,114300
+OnePlus,OnePlus 12R,8,128,Snapdragon 8 Gen 3,3,6.36,5400,50,1,36000
+OnePlus,OnePlus 12R,8,256,Snapdragon 8 Gen 3,3,6.36,4800,50,1,40900
+OnePlus,OnePlus 12R,8,512,Snapdragon 7+ Gen 3,3,6.36,5400,50,1,57000
+OnePlus,OnePlus 12R,12,128,Snapdragon 7+ Gen 3,3,6.36,5400,50,1,47400
+OnePlus,OnePlus 12R,12,256,Snapdragon 8 Gen 3,3,6.36,5400,50,1,56200
+OnePlus,OnePlus 12R,12,512,Snapdragon 8 Elite,3,6.36,6000,50,1,71200
+OnePlus,OnePlus 12R,12,1024,Snapdragon 7+ Gen 3,3,6.36,4500,50,1,101100
+OnePlus,OnePlus 12R,16,256,Snapdragon 8 Gen 2,3,6.36,5400,50,1,70400
+OnePlus,OnePlus 12R,16,512,Snapdragon 8 Gen 3,3,6.36,5400,50,1,84500
+OnePlus,OnePlus 12R,16,1024,Snapdragon 8 Gen 2,3,6.36,5400,50,1,115600
+OnePlus,OnePlus Open,8,128,Snapdragon 8 Elite,3,6.8,5400,50,1,69500
+OnePlus,OnePlus Open,8,256,Snapdragon 7+ Gen 3,3,6.8,4800,50,1,77600
+OnePlus,OnePlus Open,8,512,Snapdragon 8 Gen 3,3,6.8,6000,50,1,92800
+OnePlus,OnePlus Open,12,128,Snapdragon 8 Elite,3,6.8,5400,50,1,84600
+OnePlus,OnePlus Open,12,256,Snapdragon 8 Elite,3,6.8,4500,50,1,92300
+OnePlus,OnePlus Open,12,512,Snapdragon 7+ Gen 3,3,6.8,4800,50,1,106500
+OnePlus,OnePlus Open,12,1024,Snapdragon 8 Gen 3,3,6.8,4500,50,1,135700
+OnePlus,OnePlus Open,16,256,Snapdragon 7+ Gen 3,3,6.8,5000,50,1,104500
+OnePlus,OnePlus Open,16,512,Snapdragon 7+ Gen 3,3,6.8,5000,50,1,120000
+OnePlus,OnePlus Open,16,1024,Snapdragon 7+ Gen 3,3,6.8,5000,50,1,150400
+OnePlus,OnePlus Nord 4,8,128,Snapdragon 8 Gen 2,3,6.36,4500,50,1,35100
+OnePlus,OnePlus Nord 4,8,256,Snapdragon 8 Elite,3,6.36,6000,50,1,40900
+OnePlus,OnePlus Nord 4,8,512,Snapdragon 8 Gen 2,3,6.36,4800,50,1,58300
+OnePlus,OnePlus Nord 4,12,128,Snapdragon 8 Elite,3,6.36,4500,50,1,47300
+OnePlus,OnePlus Nord 4,12,256,Snapdragon 8 Gen 3,3,6.36,4800,50,1,54700
+OnePlus,OnePlus Nord 4,12,512,Snapdragon 8 Gen 3,3,6.36,4800,50,1,70200
+OnePlus,OnePlus Nord 4,12,1024,Snapdragon 7+ Gen 3,3,6.36,4500,50,1,102000
+OnePlus,OnePlus Nord 4,16,256,Snapdragon 8 Gen 3,3,6.36,5400,50,1,71500
+OnePlus,OnePlus Nord 4,16,512,Snapdragon 8 Gen 2,3,6.36,5000,50,1,84300
+OnePlus,OnePlus Nord 4,16,1024,Snapdragon 8 Elite,3,6.36,4800,50,1,114900
+Google Pixel,Pixel 9 Pro XL,8,128,Google Tensor G4,4,6.8,6000,50,1,89300
+Google Pixel,Pixel 9 Pro XL,8,256,Google Tensor G3,4,6.8,6000,50,1,99400
+Google Pixel,Pixel 9 Pro XL,8,512,Google Tensor G3,4,6.8,5400,50,1,114600
+Google Pixel,Pixel 9 Pro XL,12,128,Google Tensor G4,4,6.8,4500,50,1,105600
+Google Pixel,Pixel 9 Pro XL,12,256,Google Tensor G4,4,6.8,4500,50,1,113500
+Google Pixel,Pixel 9 Pro XL,12,512,Google Tensor G3,4,6.8,6000,50,1,126100
+Google Pixel,Pixel 9 Pro XL,12,1024,Google Tensor G4,4,6.8,5000,50,1,157800
+Google Pixel,Pixel 9 Pro XL,16,256,Google Tensor G3,4,6.8,5000,50,1,124900
+Google Pixel,Pixel 9 Pro XL,16,512,Google Tensor G3,4,6.8,4500,50,1,141400
+Google Pixel,Pixel 9 Pro XL,16,1024,Google Tensor G3,4,6.8,4500,50,1,171400
+Google Pixel,Pixel 9 Pro,8,128,Google Tensor G3,4,6.8,5400,50,1,92000
+Google Pixel,Pixel 9 Pro,8,256,Google Tensor G4,4,6.8,5400,50,1,97400
+Google Pixel,Pixel 9 Pro,8,512,Google Tensor G3,4,6.8,6000,50,1,113900
+Google Pixel,Pixel 9 Pro,12,128,Google Tensor G3,4,6.8,5400,50,1,104900
+Google Pixel,Pixel 9 Pro,12,256,Google Tensor G3,4,6.8,5000,50,1,111700
+Google Pixel,Pixel 9 Pro,12,512,Google Tensor G4,4,6.8,5000,50,1,127500
+Google Pixel,Pixel 9 Pro,12,1024,Google Tensor G4,4,6.8,5400,50,1,158000
+Google Pixel,Pixel 9 Pro,16,256,Google Tensor G3,4,6.8,5000,50,1,124800
+Google Pixel,Pixel 9 Pro,16,512,Google Tensor G3,4,6.8,5000,50,1,140400
+Google Pixel,Pixel 9 Pro,16,1024,Google Tensor G3,4,6.8,4800,50,1,171100
+Google Pixel,Pixel 9,8,128,Google Tensor G3,4,6.36,5000,50,1,55300
+Google Pixel,Pixel 9,8,256,Google Tensor G3,4,6.36,6000,50,1,61700
+Google Pixel,Pixel 9,8,512,Google Tensor G4,4,6.36,4500,50,1,77600
+Google Pixel,Pixel 9,12,128,Google Tensor G3,4,6.36,5400,50,1,70400
+Google Pixel,Pixel 9,12,256,Google Tensor G4,4,6.36,5400,50,1,78300
+Google Pixel,Pixel 9,12,512,Google Tensor G3,4,6.36,5400,50,1,90700
+Google Pixel,Pixel 9,12,1024,Google Tensor G4,4,6.36,5000,50,1,121600
+Google Pixel,Pixel 9,16,256,Google Tensor G3,4,6.36,4800,50,1,90900
+Google Pixel,Pixel 9,16,512,Google Tensor G3,4,6.36,5400,50,1,106900
+Google Pixel,Pixel 9,16,1024,Google Tensor G3,4,6.36,5400,50,1,136900
+Google Pixel,Pixel 8 Pro,8,128,Google Tensor G3,4,6.8,5000,50,1,92000
+Google Pixel,Pixel 8 Pro,8,256,Google Tensor G3,4,6.8,5000,50,1,97900
+Google Pixel,Pixel 8 Pro,8,512,Google Tensor G3,4,6.8,4800,50,1,112100
+Google Pixel,Pixel 8 Pro,12,128,Google Tensor G4,4,6.8,5000,50,1,103600
+Google Pixel,Pixel 8 Pro,12,256,Google Tensor G4,4,6.8,4800,50,1,111500
+Google Pixel,Pixel 8 Pro,12,512,Google Tensor G3,4,6.8,5000,50,1,128600
+Google Pixel,Pixel 8 Pro,12,1024,Google Tensor G3,4,6.8,4500,50,1,156400
+Google Pixel,Pixel 8 Pro,16,256,Google Tensor G3,4,6.8,4800,50,1,126100
+Google Pixel,Pixel 8 Pro,16,512,Google Tensor G4,4,6.8,5000,50,1,139700
+Google Pixel,Pixel 8 Pro,16,1024,Google Tensor G4,4,6.8,5000,50,1,169800
+Google Pixel,Pixel 8a,8,128,Google Tensor G4,4,6.36,6000,50,1,55300
+Google Pixel,Pixel 8a,8,256,Google Tensor G4,4,6.36,5400,50,1,62100
+Google Pixel,Pixel 8a,8,512,Google Tensor G4,4,6.36,6000,50,1,77800
+Google Pixel,Pixel 8a,12,128,Google Tensor G3,4,6.36,5400,50,1,70000
+Google Pixel,Pixel 8a,12,256,Google Tensor G3,4,6.36,4800,50,1,75900
+Google Pixel,Pixel 8a,12,512,Google Tensor G3,4,6.36,5400,50,1,91100
+Google Pixel,Pixel 8a,12,1024,Google Tensor G4,4,6.36,5400,50,1,122700
+Google Pixel,Pixel 8a,16,256,Google Tensor G4,4,6.36,6000,50,1,92200
+Google Pixel,Pixel 8a,16,512,Google Tensor G4,4,6.36,4800,50,1,105300
+Google Pixel,Pixel 8a,16,1024,Google Tensor G3,4,6.36,4500,50,1,135700
+Xiaomi,Xiaomi 15 Pro,8,128,Snapdragon 8 Elite,3,6.8,6000,50,1,65700
+Xiaomi,Xiaomi 15 Pro,8,256,Snapdragon 8 Gen 3,3,6.8,6000,50,1,73000
+Xiaomi,Xiaomi 15 Pro,8,512,Snapdragon 8s Gen 3,3,6.8,5400,50,1,87700
+Xiaomi,Xiaomi 15 Pro,12,128,Snapdragon 8s Gen 3,3,6.8,5000,50,1,80300
+Xiaomi,Xiaomi 15 Pro,12,256,Snapdragon 8 Elite,3,6.8,6000,50,1,85900
+Xiaomi,Xiaomi 15 Pro,12,512,Snapdragon 8 Gen 3,3,6.8,4800,50,1,101500
+Xiaomi,Xiaomi 15 Pro,12,1024,Snapdragon 8 Elite,3,6.8,4800,50,1,131400
+Xiaomi,Xiaomi 15 Pro,16,256,Snapdragon 8 Gen 3,3,6.8,6000,50,1,99800
+Xiaomi,Xiaomi 15 Pro,16,512,Snapdragon 8 Gen 3,3,6.8,4500,50,1,116100
+Xiaomi,Xiaomi 15 Pro,16,1024,Snapdragon 8s Gen 3,3,6.8,6000,50,1,146400
+Xiaomi,Xiaomi 15,8,128,Dimensity 7300-Ultra,3,6.36,4500,50,1,29900
+Xiaomi,Xiaomi 15,8,256,Dimensity 7300-Ultra,3,6.36,5000,50,1,39300
+Xiaomi,Xiaomi 15,8,512,Snapdragon 8s Gen 3,3,6.36,4500,50,1,54300
+Xiaomi,Xiaomi 15,12,128,Snapdragon 8 Gen 3,3,6.36,5000,50,1,45500
+Xiaomi,Xiaomi 15,12,256,Snapdragon 8 Gen 3,3,6.36,5400,50,1,50900
+Xiaomi,Xiaomi 15,12,512,Snapdragon 8 Gen 3,3,6.36,4800,50,1,66500
+Xiaomi,Xiaomi 15,12,1024,Snapdragon 8 Gen 3,3,6.36,4500,50,1,95700
+Xiaomi,Xiaomi 15,16,256,Snapdragon 8 Gen 3,3,6.36,5000,50,1,66900
+Xiaomi,Xiaomi 15,16,512,Dimensity 7300-Ultra,3,6.36,5400,50,1,80000
+Xiaomi,Xiaomi 15,16,1024,Snapdragon 8s Gen 3,3,6.36,5000,50,1,112300
+Xiaomi,Xiaomi 14 Ultra,8,128,Snapdragon 8s Gen 3,3,6.8,5000,200,1,66000
+Xiaomi,Xiaomi 14 Ultra,8,256,Snapdragon 8s Gen 3,3,6.8,5400,200,1,71800
+Xiaomi,Xiaomi 14 Ultra,8,512,Snapdragon 8 Elite,3,6.8,5400,200,1,87800
+Xiaomi,Xiaomi 14 Ultra,12,128,Dimensity 7300-Ultra,3,6.8,4500,200,1,78300
+Xiaomi,Xiaomi 14 Ultra,12,256,Snapdragon 8 Gen 3,3,6.8,6000,200,1,87900
+Xiaomi,Xiaomi 14 Ultra,12,512,Snapdragon 8 Elite,3,6.8,5000,200,1,102800
+Xiaomi,Xiaomi 14 Ultra,12,1024,Snapdragon 8 Elite,3,6.8,4800,200,1,132400
+Xiaomi,Xiaomi 14 Ultra,16,256,Snapdragon 8s Gen 3,3,6.8,5000,200,1,100200
+Xiaomi,Xiaomi 14 Ultra,16,512,Snapdragon 8s Gen 3,3,6.8,5400,200,1,114800
+Xiaomi,Xiaomi 14 Ultra,16,1024,Snapdragon 8s Gen 3,3,6.8,5000,200,1,146100
+Xiaomi,Redmi Note 14 Pro+,8,128,Dimensity 7300-Ultra,3,6.8,5000,50,1,66700
+Xiaomi,Redmi Note 14 Pro+,8,256,Snapdragon 8 Elite,3,6.8,4800,50,1,72800
+Xiaomi,Redmi Note 14 Pro+,8,512,Snapdragon 8s Gen 3,3,6.8,5400,50,1,87600
+Xiaomi,Redmi Note 14 Pro+,12,128,Snapdragon 8s Gen 3,3,6.8,6000,50,1,78100
+Xiaomi,Redmi Note 14 Pro+,12,256,Snapdragon 8s Gen 3,3,6.8,4500,50,1,86700
+Xiaomi,Redmi Note 14 Pro+,12,512,Dimensity 7300-Ultra,3,6.8,5000,50,1,100900
+Xiaomi,Redmi Note 14 Pro+,12,1024,Snapdragon 8s Gen 3,3,6.8,6000,50,1,130500
+Xiaomi,Redmi Note 14 Pro+,16,256,Snapdragon 8s Gen 3,3,6.8,5400,50,1,99700
+Xiaomi,Redmi Note 14 Pro+,16,512,Snapdragon 8 Gen 3,3,6.8,6000,50,1,115900
+Xiaomi,Redmi Note 14 Pro+,16,1024,Snapdragon 8s Gen 3,3,6.8,5400,50,1,144700
+Xiaomi,Xiaomi 14 Civi,8,128,Snapdragon 8 Gen 3,3,6.36,5000,50,1,31200
+Xiaomi,Xiaomi 14 Civi,8,256,Snapdragon 8 Gen 3,3,6.36,5000,50,1,38200
+Xiaomi,Xiaomi 14 Civi,8,512,Snapdragon 8s Gen 3,3,6.36,4500,50,1,51600
+Xiaomi,Xiaomi 14 Civi,12,128,Snapdragon 8 Gen 3,3,6.36,4800,50,1,44200
+Xiaomi,Xiaomi 14 Civi,12,256,Snapdragon 8 Elite,3,6.36,6000,50,1,52100
+Xiaomi,Xiaomi 14 Civi,12,512,Snapdragon 8 Elite,3,6.36,4800,50,1,65900
+Xiaomi,Xiaomi 14 Civi,12,1024,Snapdragon 8s Gen 3,3,6.36,4500,50,1,98100
+Xiaomi,Xiaomi 14 Civi,16,256,Snapdragon 8 Gen 3,3,6.36,5400,50,1,67400
+Xiaomi,Xiaomi 14 Civi,16,512,Dimensity 7300-Ultra,3,6.36,6000,50,1,82300
+Xiaomi,Xiaomi 14 Civi,16,1024,Dimensity 7300-Ultra,3,6.36,5400,50,1,111400
+Nothing,Nothing Phone (3),8,128,Dimensity 7200 Pro,4,6.36,4800,50,1,25600
+Nothing,Nothing Phone (3),8,256,Snapdragon 8+ Gen 1,4,6.36,5400,50,1,32000
+Nothing,Nothing Phone (3),8,512,Snapdragon 8+ Gen 1,4,6.36,4500,50,1,47300
+Nothing,Nothing Phone (3),12,128,Dimensity 7200 Pro,4,6.36,5000,50,1,39800
+Nothing,Nothing Phone (3),12,256,Dimensity 7350 Pro,4,6.36,4500,50,1,46400
+Nothing,Nothing Phone (3),12,512,Dimensity 7350 Pro,4,6.36,6000,50,1,62600
+Nothing,Nothing Phone (3),12,1024,Dimensity 7200 Pro,4,6.36,4800,50,1,92000
+Nothing,Nothing Phone (3),16,256,Dimensity 7200 Pro,4,6.36,5000,50,1,60600
+Nothing,Nothing Phone (3),16,512,Dimensity 7200 Pro,4,6.36,5400,50,1,75500
+Nothing,Nothing Phone (3),16,1024,Snapdragon 8+ Gen 1,4,6.36,4800,50,1,106500
+Nothing,Nothing Phone (2),8,128,Dimensity 7200 Pro,4,6.36,4800,50,1,25400
+Nothing,Nothing Phone (2),8,256,Snapdragon 8s Gen 4,4,6.36,5000,50,1,33100
+Nothing,Nothing Phone (2),8,512,Dimensity 7200 Pro,4,6.36,5400,50,1,48900
+Nothing,Nothing Phone (2),12,128,Snapdragon 8+ Gen 1,4,6.36,5400,50,1,37800
+Nothing,Nothing Phone (2),12,256,Snapdragon 8+ Gen 1,4,6.36,6000,50,1,47600
+Nothing,Nothing Phone (2),12,512,Dimensity 7350 Pro,4,6.36,4500,50,1,62000
+Nothing,Nothing Phone (2),12,1024,Snapdragon 8s Gen 4,4,6.36,6000,50,1,92100
+Nothing,Nothing Phone (2),16,256,Snapdragon 8s Gen 4,4,6.36,4800,50,1,60900
+Nothing,Nothing Phone (2),16,512,Snapdragon 8+ Gen 1,4,6.36,4500,50,1,76100
+Nothing,Nothing Phone (2),16,1024,Dimensity 7350 Pro,4,6.36,5000,50,1,106800
+Nothing,Nothing Phone (2a) Plus,8,128,Dimensity 7200 Pro,4,6.36,4500,50,1,25000
+Nothing,Nothing Phone (2a) Plus,8,256,Dimensity 7200 Pro,4,6.36,5000,50,1,33800
+Nothing,Nothing Phone (2a) Plus,8,512,Dimensity 7200 Pro,4,6.36,6000,50,1,46300
+Nothing,Nothing Phone (2a) Plus,12,128,Snapdragon 8s Gen 4,4,6.36,4800,50,1,40300
+Nothing,Nothing Phone (2a) Plus,12,256,Dimensity 7350 Pro,4,6.36,4800,50,1,45600
+Nothing,Nothing Phone (2a) Plus,12,512,Dimensity 7200 Pro,4,6.36,4500,50,1,62800
+Nothing,Nothing Phone (2a) Plus,12,1024,Snapdragon 8s Gen 4,4,6.36,5400,50,1,90900
+Nothing,Nothing Phone (2a) Plus,16,256,Dimensity 7350 Pro,4,6.36,4500,50,1,59400
+Nothing,Nothing Phone (2a) Plus,16,512,Dimensity 7350 Pro,4,6.36,4500,50,1,75400
+Nothing,Nothing Phone (2a) Plus,16,1024,Dimensity 7350 Pro,4,6.36,5000,50,1,106000
+Nothing,Nothing Phone (2a),8,128,Snapdragon 8+ Gen 1,4,6.36,4800,50,1,25900
+Nothing,Nothing Phone (2a),8,256,Dimensity 7200 Pro,4,6.36,6000,50,1,34000
+Nothing,Nothing Phone (2a),8,512,Snapdragon 8+ Gen 1,4,6.36,4800,50,1,46900
+Nothing,Nothing Phone (2a),12,128,Snapdragon 8s Gen 4,4,6.36,6000,50,1,39300
+Nothing,Nothing Phone (2a),12,256,Snapdragon 8+ Gen 1,4,6.36,5400,50,1,47600
+Nothing,Nothing Phone (2a),12,512,Snapdragon 8+ Gen 1,4,6.36,4800,50,1,62100
+Nothing,Nothing Phone (2a),12,1024,Dimensity 7350 Pro,4,6.36,5400,50,1,91200
+Nothing,Nothing Phone (2a),16,256,Snapdragon 8s Gen 4,4,6.36,5400,50,1,60400
+Nothing,Nothing Phone (2a),16,512,Snapdragon 8+ Gen 1,4,6.36,4500,50,1,76000
+Nothing,Nothing Phone (2a),16,1024,Dimensity 7350 Pro,4,6.36,6000,50,1,105400
+Vivo,Vivo X200 Pro,8,128,Dimensity 9200,3,6.8,5000,50,1,69000
+Vivo,Vivo X200 Pro,8,256,Dimensity 9200+,3,6.8,4800,50,1,76200
+Vivo,Vivo X200 Pro,8,512,Dimensity 9200,3,6.8,4500,50,1,90600
+Vivo,Vivo X200 Pro,12,128,Dimensity 9200,3,6.8,6000,50,1,82600
+Vivo,Vivo X200 Pro,12,256,Dimensity 9200+,3,6.8,5000,50,1,88700
+Vivo,Vivo X200 Pro,12,512,Dimensity 9200,3,6.8,5000,50,1,103600
+Vivo,Vivo X200 Pro,12,1024,Dimensity 9400,3,6.8,6000,50,1,135600
+Vivo,Vivo X200 Pro,16,256,Dimensity 9200+,3,6.8,4800,50,1,105100
+Vivo,Vivo X200 Pro,16,512,Dimensity 9200+,3,6.8,4800,50,1,120200
+Vivo,Vivo X200 Pro,16,1024,Dimensity 9300,3,6.8,6000,50,1,148600
+Vivo,Vivo X100 Pro,8,128,Dimensity 9300,3,6.8,4500,50,1,69700
+Vivo,Vivo X100 Pro,8,256,Dimensity 9400,3,6.8,5000,50,1,76400
+Vivo,Vivo X100 Pro,8,512,Dimensity 9400,3,6.8,6000,50,1,91100
+Vivo,Vivo X100 Pro,12,128,Dimensity 9300,3,6.8,4500,50,1,82300
+Vivo,Vivo X100 Pro,12,256,Dimensity 9200+,3,6.8,5400,50,1,89300
+Vivo,Vivo X100 Pro,12,512,Dimensity 9300,3,6.8,4800,50,1,105800
+Vivo,Vivo X100 Pro,12,1024,Dimensity 9200+,3,6.8,6000,50,1,135700
+Vivo,Vivo X100 Pro,16,256,Dimensity 9200+,3,6.8,4800,50,1,103600
+Vivo,Vivo X100 Pro,16,512,Dimensity 9200,3,6.8,5000,50,1,119000
+Vivo,Vivo X100 Pro,16,1024,Dimensity 9400,3,6.8,5400,50,1,147900
+Vivo,Vivo V40 Pro,8,128,Dimensity 9300,3,6.8,4800,50,1,69900
+Vivo,Vivo V40 Pro,8,256,Dimensity 9200,3,6.8,6000,50,1,76100
+Vivo,Vivo V40 Pro,8,512,Dimensity 9400,3,6.8,5400,50,1,89700
+Vivo,Vivo V40 Pro,12,128,Dimensity 9200+,3,6.8,6000,50,1,81600
+Vivo,Vivo V40 Pro,12,256,Dimensity 9200,3,6.8,5000,50,1,91400
+Vivo,Vivo V40 Pro,12,512,Dimensity 9200+,3,6.8,6000,50,1,105200
+Vivo,Vivo V40 Pro,12,1024,Dimensity 9200+,3,6.8,4500,50,1,136400
+Vivo,Vivo V40 Pro,16,256,Dimensity 9300,3,6.8,5400,50,1,102700
+Vivo,Vivo V40 Pro,16,512,Dimensity 9200+,3,6.8,6000,50,1,118500
+Vivo,Vivo V40 Pro,16,1024,Dimensity 9400,3,6.8,5400,50,1,150500
+Vivo,Vivo T3 Ultra,8,128,Dimensity 9200+,3,6.8,5400,200,1,67600
+Vivo,Vivo T3 Ultra,8,256,Dimensity 9300,3,6.8,4500,200,1,74800
+Vivo,Vivo T3 Ultra,8,512,Dimensity 9200+,3,6.8,5400,200,1,90100
+Vivo,Vivo T3 Ultra,12,128,Dimensity 9400,3,6.8,4800,200,1,83300
+Vivo,Vivo T3 Ultra,12,256,Dimensity 9300,3,6.8,5400,200,1,90500
+Vivo,Vivo T3 Ultra,12,512,Dimensity 9200+,3,6.8,6000,200,1,105300
+Vivo,Vivo T3 Ultra,12,1024,Dimensity 9300,3,6.8,5400,200,1,136300
+Vivo,Vivo T3 Ultra,16,256,Dimensity 9400,3,6.8,5400,200,1,105100
+Vivo,Vivo T3 Ultra,16,512,Dimensity 9200,3,6.8,5000,200,1,117700
+Vivo,Vivo T3 Ultra,16,1024,Dimensity 9200+,3,6.8,4800,200,1,149400

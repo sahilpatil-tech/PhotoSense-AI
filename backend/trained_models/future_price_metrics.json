@@ -1,0 +1,10 @@
+{
+  "model_name": "Future Price Forecasting Regressor (Gradient Boosting)",
+  "algorithm": "GradientBoostingRegressor",
+  "dataset_samples": 400,
+  "test_samples": 80,
+  "mae_inr": 1128.23,
+  "rmse_inr": 1442.21,
+  "r2_score": 0.9981,
+  "note": "Trained on sample historical depreciation trajectories for temporal forecasting."
+}

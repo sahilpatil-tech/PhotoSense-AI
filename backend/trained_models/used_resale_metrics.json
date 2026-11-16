@@ -1,0 +1,10 @@
+{
+  "model_name": "Used Smartphone Resale Regressor (Random Forest)",
+  "algorithm": "RandomForestRegressor",
+  "dataset_samples": 450,
+  "test_samples": 90,
+  "mae_inr": 3412.87,
+  "rmse_inr": 5217.01,
+  "r2_score": 0.9404,
+  "note": "Trained on sample secondary market transactions for development & API evaluation."
+}

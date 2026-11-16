@@ -1,0 +1,401 @@
+brand,baseline_price,horizon_months,lifecycle_stage,volatility_index,future_price,depreciation_pct
+Nothing,138000,6,mid,4,120800,12.46
+Samsung,35000,6,mid,10,31000,11.43
+Nothing,35000,6,early,8,31000,11.43
+Vivo,89000,12,refresh,3,62300,30.0
+Google Pixel,74500,3,mid,4,69500,6.71
+Google Pixel,138000,1,refresh,7,132400,4.06
+Nothing,48000,3,early,3,46500,3.12
+Google Pixel,138000,12,refresh,8,96900,29.78
+Google Pixel,74500,1,post,6,72400,2.82
+Nothing,89000,1,early,8,87300,1.91
+Apple,48000,12,early,9,42100,12.29
+Vivo,114000,1,mid,5,111200,2.46
+OnePlus,138000,6,post,3,120700,12.54
+Xiaomi,35000,3,post,8,31500,10.0
+Xiaomi,35000,3,mid,7,32500,7.14
+Google Pixel,35000,3,post,10,32900,6.0
+Samsung,74500,1,refresh,6,73200,1.74
+Nothing,138000,3,early,2,129500,6.16
+Google Pixel,114000,6,early,9,103000,9.65
+Nothing,138000,3,post,9,127100,7.9
+Vivo,48000,6,mid,3,42900,10.62
+Samsung,138000,1,post,5,134200,2.75
+Vivo,74500,6,mid,2,66800,10.34
+Samsung,35000,6,early,8,32000,8.57
+Google Pixel,89000,1,post,4,85900,3.48
+Nothing,74500,12,post,8,54000,27.52
+Xiaomi,35000,3,refresh,10,31500,10.0
+Vivo,138000,3,early,3,128900,6.59
+Nothing,62000,1,mid,1,61300,1.13
+Vivo,89000,6,refresh,2,72900,18.09
+Google Pixel,48000,3,refresh,10,43900,8.54
+Nothing,89000,3,post,10,81800,8.09
+Apple,35000,6,refresh,6,32100,8.29
+Vivo,35000,12,early,5,27900,20.29
+Apple,114000,6,refresh,9,102000,10.53
+Samsung,114000,3,early,2,109800,3.68
+Nothing,89000,1,post,10,88200,0.9
+Nothing,62000,12,refresh,5,43800,29.35
+Xiaomi,62000,3,post,9,57200,7.74
+Google Pixel,74500,3,mid,5,71500,4.03
+Apple,35000,1,post,2,34900,0.29
+Samsung,138000,12,post,1,109700,20.51
+Xiaomi,138000,3,early,4,131200,4.93
+OnePlus,138000,1,refresh,5,134300,2.68
+OnePlus,138000,1,early,6,134900,2.25
+Nothing,89000,1,mid,4,86700,2.58
+OnePlus,114000,12,post,1,89200,21.75
+Google Pixel,48000,12,refresh,8,33600,30.0
+Google Pixel,114000,1,refresh,10,111400,2.28
+OnePlus,89000,1,mid,10,87800,1.35
+Vivo,138000,6,early,3,122800,11.01
+Apple,62000,12,mid,10,53500,13.71
+Samsung,89000,1,refresh,6,87500,1.69
+OnePlus,74500,1,post,4,72500,2.68
+Vivo,62000,3,refresh,3,55600,10.32
+Vivo,35000,3,early,8,33000,5.71
+Vivo,74500,3,mid,6,70800,4.97
+Nothing,138000,6,refresh,3,118000,14.49
+Apple,138000,3,mid,1,133500,3.26
+Nothing,138000,1,early,5,138000,0.0
+Nothing,138000,1,refresh,8,135900,1.52
+Apple,89000,6,early,10,84300,5.28
+Nothing,48000,6,mid,4,42300,11.88
+Xiaomi,62000,12,early,5,48300,22.1
+OnePlus,35000,1,early,4,34500,1.43
+Xiaomi,62000,6,mid,5,54100,12.74
+Samsung,35000,6,refresh,9,29800,14.86
+Samsung,35000,12,early,2,29700,15.14
+Apple,74500,12,mid,10,65000,12.75
+Nothing,138000,12,refresh,5,96700,29.93
+Samsung,114000,1,post,10,109900,3.6
+Vivo,138000,12,early,8,108000,21.74
+Nothing,114000,12,post,4,87500,23.25
+Samsung,138000,6,refresh,7,117000,15.22
+Nothing,62000,6,post,8,52200,15.81
+Google Pixel,35000,6,post,8,30500,12.86
+OnePlus,138000,6,mid,9,120200,12.9
+Vivo,114000,1,refresh,9,110800,2.81
+Vivo,62000,12,post,10,43500,29.84
+Xiaomi,48000,3,post,7,43200,10.0
+Samsung,138000,12,post,10,107000,22.46
+Xiaomi,114000,3,mid,2,107800,5.44
+Nothing,89000,12,early,10,71500,19.66
+OnePlus,89000,1,post,3,86400,2.92
+Google Pixel,35000,1,post,6,34100,2.57
+Nothing,35000,1,mid,3,34900,0.29
+Vivo,114000,1,mid,3,111400,2.28
+OnePlus,74500,12,mid,4,60100,19.33
+OnePlus,62000,6,post,6,55000,11.29
+Xiaomi,35000,12,mid,5,26000,25.71
+Xiaomi,35000,1,refresh,2,34400,1.71
+Vivo,35000,3,post,10,31900,8.86
+OnePlus,114000,12,post,7,85700,24.82
+Samsung,114000,3,post,3,106200,6.84
+Google Pixel,138000,6,post,3,119100,13.7
+Vivo,114000,3,mid,1,105400,7.54
+Apple,48000,12,post,3,40200,16.25
+Nothing,138000,12,post,10,102300,25.87
+Xiaomi,48000,12,post,9,33900,29.38
+Google Pixel,62000,3,mid,7,58500,5.65
+Xiaomi,74500,3,refresh,7,68200,8.46
+Xiaomi,62000,1,early,10,60600,2.26
+OnePlus,35000,12,early,3,29400,16.0
+Xiaomi,138000,6,post,9,113300,17.9
+Xiaomi,35000,3,post,2,32600,6.86
+Xiaomi,138000,6,early,6,122600,11.16
+Apple,74500,12,post,10,62700,15.84
+Google Pixel,62000,6,refresh,3,51500,16.94
+Xiaomi,114000,6,refresh,1,95100,16.58
+Xiaomi,48000,1,refresh,10,45400,5.42
+Google Pixel,35000,3,early,5,32900,6.0
+Xiaomi,62000,6,refresh,1,51900,16.29
+Xiaomi,48000,3,post,6,44600,7.08
+OnePlus,138000,3,post,3,130800,5.22
+Vivo,35000,6,early,3,31500,10.0
+Vivo,48000,12,post,7,34100,28.96
+Google Pixel,114000,3,mid,10,107800,5.44
+OnePlus,35000,6,early,1,31600,9.71
+Google Pixel,74500,6,post,9,63100,15.3
+Nothing,114000,12,post,5,84300,26.05
+Vivo,74500,1,refresh,8,71700,3.76
+OnePlus,89000,1,early,9,88000,1.12
+Vivo,74500,6,refresh,5,60800,18.39
+Apple,62000,12,post,4,53200,14.19
+Xiaomi,138000,3,refresh,3,124300,9.93
+Apple,114000,1,early,1,112600,1.23
+Xiaomi,35000,12,refresh,4,23700,32.29
+OnePlus,48000,1,early,10,46400,3.33
+Xiaomi,114000,3,early,2,106100,6.93
+Xiaomi,48000,12,mid,2,37200,22.5
+OnePlus,62000,12,early,8,51400,17.1
+OnePlus,138000,12,refresh,5,97800,29.13
+Apple,62000,1,post,7,60700,2.1
+Apple,62000,6,mid,8,56600,8.71
+Samsung,89000,12,mid,8,70800,20.45
+Xiaomi,138000,12,mid,10,102300,25.87
+Google Pixel,114000,6,early,1,102000,10.53
+Xiaomi,114000,6,post,1,99300,12.89
+Samsung,114000,1,early,7,111300,2.37
+Nothing,62000,12,early,9,50200,19.03
+Vivo,74500,12,post,7,54200,27.25
+Vivo,138000,1,mid,1,134600,2.46
+Nothing,138000,12,early,10,110600,19.86
+OnePlus,62000,6,post,1,55000,11.29
+Nothing,35000,6,refresh,2,30100,14.0
+Vivo,138000,6,mid,3,121800,11.74
+Google Pixel,114000,3,refresh,7,105800,7.19
+Nothing,114000,6,post,2,101100,11.32
+Google Pixel,114000,3,mid,1,106600,6.49
+Nothing,89000,3,post,7,81100,8.88
+Xiaomi,114000,6,post,9,97000,14.91
+Vivo,74500,1,early,6,71800,3.62
+Vivo,114000,1,post,2,109900,3.6
+Nothing,114000,12,mid,10,86700,23.95
+Apple,35000,3,post,1,33600,4.0
+Xiaomi,35000,3,mid,1,32400,7.43
+Apple,62000,1,post,10,60300,2.74
+Xiaomi,35000,1,early,8,34400,1.71
+Xiaomi,48000,1,mid,7,46600,2.92
+Vivo,114000,12,refresh,2,80800,29.12
+Xiaomi,89000,3,refresh,4,81400,8.54
+Xiaomi,48000,6,early,2,42600,11.25
+Vivo,74500,3,refresh,9,66200,11.14
+Samsung,89000,1,mid,2,88600,0.45
+Nothing,89000,12,mid,1,72400,18.65
+Apple,35000,1,mid,2,34900,0.29
+Xiaomi,62000,12,post,3,44400,28.39
+Nothing,62000,12,post,4,47600,23.23
+Xiaomi,114000,1,mid,8,111700,2.02
+Apple,114000,6,refresh,7,100700,11.67
+Samsung,48000,1,early,10,47000,2.08
+Vivo,89000,3,post,4,81600,8.31
+Samsung,35000,3,post,8,32400,7.43
+Nothing,35000,1,refresh,5,33600,4.0
+OnePlus,62000,12,early,2,52200,15.81
+Xiaomi,48000,3,early,8,45100,6.04
+Apple,48000,12,refresh,7,38500,19.79
+Nothing,62000,3,early,6,58200,6.13
+Samsung,114000,12,mid,7,93900,17.63
+Apple,74500,12,early,7,65000,12.75
+Xiaomi,74500,3,post,6,67400,9.53
+Nothing,48000,6,refresh,4,40200,16.25
+Apple,114000,1,refresh,3,110400,3.16
+Google Pixel,74500,12,mid,6,57700,22.55
+OnePlus,89000,3,mid,10,85200,4.27
+Vivo,48000,1,post,9,46600,2.92
+Samsung,89000,12,post,5,68500,23.03
+Google Pixel,114000,3,mid,6,107000,6.14
+Samsung,89000,3,early,7,86800,2.47
+Apple,74500,1,post,9,73100,1.88
+Vivo,138000,1,post,8,132800,3.77
+Xiaomi,138000,1,post,4,132300,4.13
+OnePlus,48000,1,early,8,47500,1.04
+Samsung,114000,12,early,8,95000,16.67
+Samsung,138000,12,mid,6,113000,18.12
+Nothing,114000,1,early,7,113800,0.18
+OnePlus,89000,1,refresh,7,87400,1.8
+Nothing,89000,3,early,10,85500,3.93
+Nothing,35000,6,early,2,31700,9.43
+Google Pixel,89000,1,refresh,6,85300,4.16
+Xiaomi,114000,1,mid,3,113600,0.35
+Samsung,89000,1,post,10,88300,0.79
+Nothing,48000,3,refresh,6,44600,7.08
+Xiaomi,114000,12,refresh,1,77100,32.37
+OnePlus,74500,12,early,8,61300,17.72
+Nothing,138000,6,post,10,117200,15.07
+Nothing,114000,1,mid,8,109800,3.68
+Google Pixel,48000,6,early,2,43000,10.42
+Apple,114000,3,post,3,111200,2.46
+Xiaomi,114000,1,refresh,7,112100,1.67
+Xiaomi,48000,12,refresh,7,31400,34.58
+Nothing,35000,6,mid,2,30700,12.29
+Vivo,48000,6,post,10,40000,16.67
+Nothing,138000,6,post,10,118600,14.06
+Xiaomi,138000,12,post,5,99100,28.19
+Vivo,62000,3,refresh,4,56400,9.03
+OnePlus,138000,1,mid,6,134200,2.75
+Samsung,89000,3,refresh,3,84500,5.06
+Vivo,114000,3,mid,4,105200,7.72
+OnePlus,89000,3,post,5,82700,7.08
+Samsung,89000,1,refresh,6,85600,3.82
+Google Pixel,89000,3,refresh,2,83400,6.29
+Google Pixel,74500,3,post,6,68300,8.32
+Nothing,89000,6,refresh,8,75200,15.51
+Vivo,89000,3,post,6,82700,7.08
+Nothing,74500,1,mid,9,71800,3.62
+Apple,74500,3,post,6,70300,5.64
+Apple,89000,3,mid,5,84900,4.61
+Apple,89000,12,early,9,78100,12.25
+Google Pixel,62000,1,refresh,7,59300,4.35
+Vivo,74500,6,post,6,62100,16.64
+OnePlus,62000,6,post,9,52600,15.16
+Nothing,74500,12,post,5,55100,26.04
+Nothing,74500,12,mid,10,57500,22.82
+Samsung,48000,6,post,9,43000,10.42
+Apple,89000,12,early,1,79600,10.56
+OnePlus,74500,3,post,10,69800,6.31
+Samsung,48000,3,post,5,45300,5.62
+Apple,138000,6,refresh,8,124400,9.86
+Google Pixel,48000,1,early,3,46800,2.5
+Nothing,138000,12,early,5,112200,18.7
+Google Pixel,114000,3,early,2,109800,3.68
+Google Pixel,35000,6,post,10,29800,14.86
+OnePlus,114000,12,early,6,93700,17.81
+Xiaomi,35000,6,mid,10,29500,15.71
+OnePlus,74500,3,refresh,3,67600,9.26
+OnePlus,74500,6,early,5,67100,9.93
+Nothing,35000,3,mid,2,33200,5.14
+Samsung,89000,6,refresh,5,76200,14.38
+Nothing,114000,6,early,9,102500,10.09
+Vivo,48000,1,mid,9,46500,3.12
+Vivo,74500,12,refresh,3,50600,32.08
+Samsung,89000,3,mid,9,84700,4.83
+Vivo,89000,1,post,8,88000,1.12
+Apple,138000,3,early,8,133000,3.62
+Nothing,62000,3,post,10,57300,7.58
+OnePlus,48000,6,early,2,43400,9.58
+Vivo,114000,3,mid,5,105100,7.81
+Samsung,35000,12,early,2,29200,16.57
+Google Pixel,138000,12,early,4,111300,19.35
+Vivo,114000,1,post,2,113000,0.88
+Apple,35000,6,early,2,33500,4.29
+Xiaomi,48000,3,mid,6,43900,8.54
+Samsung,138000,6,refresh,6,117200,15.07
+Xiaomi,138000,3,early,2,132200,4.2
+Vivo,35000,3,mid,5,32300,7.71
+Vivo,89000,1,early,4,88800,0.22
+Vivo,114000,12,refresh,10,73700,35.35
+Nothing,35000,3,refresh,7,31900,8.86
+Xiaomi,48000,12,early,6,37200,22.5
+Apple,89000,3,post,6,86000,3.37
+Xiaomi,114000,1,early,6,111700,2.02
+Google Pixel,62000,12,refresh,8,42400,31.61
+Google Pixel,62000,12,mid,2,50300,18.87
+Vivo,74500,6,mid,1,67200,9.8
+Google Pixel,114000,1,post,8,111200,2.46
+Nothing,35000,1,mid,7,34100,2.57
+Xiaomi,35000,3,early,6,33600,4.0
+OnePlus,48000,12,early,4,40300,16.04
+Nothing,74500,6,refresh,7,61800,17.05
+Nothing,89000,12,post,9,64700,27.3
+Vivo,74500,1,early,5,73100,1.88
+Samsung,114000,3,early,2,110500,3.07
+Vivo,35000,12,early,3,28100,19.71
+Nothing,62000,3,refresh,10,56600,8.71
+Vivo,35000,12,post,4,25400,27.43
+Google Pixel,74500,6,refresh,9,61800,17.05
+Vivo,35000,12,early,7,27700,20.86
+Vivo,74500,12,post,1,54500,26.85
+Xiaomi,114000,6,mid,8,98100,13.95
+OnePlus,114000,12,post,2,88400,22.46
+Google Pixel,114000,12,post,9,84800,25.61
+Xiaomi,35000,12,refresh,8,22900,34.57
+Google Pixel,89000,6,refresh,6,73200,17.75
+Xiaomi,35000,3,refresh,6,32000,8.57
+Xiaomi,35000,6,post,2,29800,14.86
+OnePlus,74500,6,early,4,67100,9.93
+Nothing,62000,1,early,5,60000,3.23
+Samsung,35000,6,early,8,32200,8.0
+Google Pixel,89000,12,refresh,1,65000,26.97
+Xiaomi,35000,6,post,10,29000,17.14
+Xiaomi,35000,12,early,4,27600,21.14
+Xiaomi,138000,6,mid,10,117500,14.86
+Google Pixel,48000,12,early,9,38100,20.62
+OnePlus,35000,6,post,4,30800,12.0
+Apple,114000,1,refresh,5,110200,3.33
+Vivo,89000,12,post,4,64700,27.3
+Apple,114000,6,refresh,7,103400,9.3
+OnePlus,48000,12,post,5,36700,23.54
+Google Pixel,114000,3,early,9,109500,3.95
+Xiaomi,74500,3,post,5,69700,6.44
+Xiaomi,138000,12,early,9,105800,23.33
+Google Pixel,48000,3,mid,5,45800,4.58
+Google Pixel,62000,1,mid,7,60200,2.9
+OnePlus,114000,3,refresh,10,103000,9.65
+Samsung,35000,3,mid,1,33100,5.43
+Vivo,62000,12,post,9,44800,27.74
+Google Pixel,114000,1,mid,3,110800,2.81
+Apple,62000,6,mid,1,59300,4.35
+Google Pixel,138000,1,early,2,134800,2.32
+OnePlus,138000,1,post,6,135800,1.59
+Apple,74500,3,mid,2,72300,2.95
+Xiaomi,35000,6,post,2,29600,15.43
+Apple,138000,6,refresh,10,124800,9.57
+Vivo,114000,3,post,4,103900,8.86
+Samsung,48000,6,post,7,41900,12.71
+Xiaomi,35000,12,refresh,2,23700,32.29
+Google Pixel,74500,3,refresh,3,68100,8.59
+Nothing,62000,6,early,10,54400,12.26
+Nothing,114000,1,mid,5,112000,1.75
+OnePlus,114000,6,early,9,104300,8.51
+Vivo,74500,12,early,7,60000,19.46
+OnePlus,62000,1,mid,5,60100,3.06
+Samsung,74500,6,post,1,66000,11.41
+Apple,138000,12,post,7,118100,14.42
+OnePlus,114000,12,early,3,95500,16.23
+Xiaomi,35000,6,post,10,29400,16.0
+Xiaomi,114000,6,post,1,98800,13.33
+Nothing,114000,3,post,3,104300,8.51
+Samsung,114000,6,refresh,10,95400,16.32
+Samsung,48000,3,post,6,45000,6.25
+Vivo,114000,3,refresh,3,104700,8.16
+Vivo,62000,6,mid,2,54500,12.1
+Samsung,74500,12,mid,1,63000,15.44
+Xiaomi,114000,3,early,8,105800,7.19
+Nothing,138000,3,early,7,131500,4.71
+Xiaomi,62000,3,early,6,57600,7.1
+Xiaomi,35000,1,post,8,34400,1.71
+Google Pixel,35000,3,mid,4,33600,4.0
+Vivo,138000,6,refresh,8,112000,18.84
+Google Pixel,138000,3,mid,5,131200,4.93
+Samsung,74500,3,post,3,69000,7.38
+OnePlus,48000,12,mid,6,38200,20.42
+Nothing,74500,1,early,8,72100,3.22
+OnePlus,114000,12,mid,7,90800,20.35
+Nothing,89000,6,early,2,81100,8.88
+Apple,62000,3,post,6,60600,2.26
+Nothing,138000,1,early,5,135700,1.67
+Google Pixel,62000,12,refresh,3,45200,27.1
+Xiaomi,35000,3,refresh,3,31800,9.14
+OnePlus,74500,3,early,6,71500,4.03
+Google Pixel,48000,6,early,6,42500,11.46
+Samsung,74500,6,refresh,7,63400,14.9
+OnePlus,89000,6,refresh,7,76100,14.49
+OnePlus,114000,12,mid,9,90500,20.61
+Nothing,114000,12,early,4,92100,19.21
+Samsung,48000,1,post,5,46400,3.33
+Google Pixel,74500,1,post,1,72700,2.42
+Nothing,89000,12,post,8,64600,27.42
+Nothing,138000,3,early,6,128900,6.59
+Vivo,62000,3,mid,9,58500,5.65
+Xiaomi,114000,3,early,9,108100,5.18
+Samsung,74500,1,mid,8,73700,1.07
+OnePlus,35000,6,early,7,31500,10.0
+Apple,138000,6,mid,1,127300,7.75
+Vivo,114000,12,post,5,83200,27.02
+Apple,62000,1,post,6,62200,-0.32
+Nothing,138000,3,mid,1,132200,4.2
+OnePlus,62000,1,early,9,62000,0.0
+Google Pixel,35000,12,refresh,3,24800,29.14
+Vivo,138000,12,early,1,113700,17.61
+Samsung,74500,12,refresh,3,55400,25.64
+Google Pixel,138000,12,refresh,10,92700,32.83
+Nothing,35000,6,mid,8,30800,12.0
+Google Pixel,74500,6,post,2,65700,11.81
+Vivo,62000,3,post,7,56100,9.52
+Xiaomi,62000,12,mid,3,48300,22.1
+Xiaomi,114000,1,refresh,8,109700,3.77
+Vivo,74500,6,mid,3,66100,11.28
+OnePlus,138000,3,post,5,129300,6.3
+Xiaomi,35000,1,early,9,34200,2.29
+Apple,74500,6,refresh,5,67600,9.26
+Vivo,89000,1,early,8,86100,3.26
+Samsung,138000,12,early,2,117100,15.14
+Nothing,62000,6,post,8,53500,13.71
+OnePlus,62000,3,mid,3,57700,6.94
+Xiaomi,62000,1,post,9,59000,4.84
+Google Pixel,35000,1,mid,8,34200,2.29
+Google Pixel,138000,12,refresh,10,95300,30.94
+Xiaomi,62000,12,refresh,2,41700,32.74

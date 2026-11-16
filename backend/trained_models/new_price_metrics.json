@@ -1,0 +1,10 @@
+{
+  "model_name": "New Smartphone Price Regressor (Gradient Boosting)",
+  "algorithm": "GradientBoostingRegressor",
+  "dataset_samples": 400,
+  "test_samples": 80,
+  "mae_inr": 1609.07,
+  "rmse_inr": 2675.43,
+  "r2_score": 0.9964,
+  "note": "Trained on sample smartphone launch dataset for development & API evaluation."
+}

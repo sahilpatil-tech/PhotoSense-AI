@@ -1,0 +1,451 @@
+brand,original_price,purchase_year,age_months,battery_health,condition,warranty_status,screen_status,resale_price
+Google Pixel,59999,2023,42,71,fair,expired,flawless,16100
+Apple,159900,2025,14,89,excellent,applecare,flawless,161000
+Vivo,39999,2023,38,72,good,expired,flawless,12900
+Xiaomi,39999,2022,53,60,fair,expired,flawless,7500
+OnePlus,64999,2023,46,63,good,expired,cracked,12600
+Apple,129900,2022,56,61,excellent,expired,flawless,54200
+Vivo,29999,2024,32,73,poor,expired,flawless,7400
+Nothing,29999,2025,14,91,good,expired,cracked,13300
+Xiaomi,49999,2024,31,81,poor,expired,flawless,14200
+Nothing,64999,2023,43,68,poor,expired,flawless,12600
+Nothing,64999,2022,54,63,fair,expired,flawless,12300
+Google Pixel,59999,2022,50,62,poor,expired,flawless,10900
+Samsung,134999,2022,58,63,fair,expired,flawless,32100
+Vivo,49999,2025,13,90,fair,expired,flawless,30000
+Nothing,29999,2025,16,89,fair,expired,flawless,17100
+Vivo,29999,2025,21,85,excellent,expired,replaced,17100
+OnePlus,49999,2022,51,66,excellent,expired,flawless,15500
+Apple,129900,2023,43,72,fair,applecare,flawless,56400
+Xiaomi,39999,2022,49,63,excellent,expired,cracked,6800
+Xiaomi,49999,2025,19,85,excellent,expired,flawless,33100
+Nothing,49999,2025,21,81,good,expired,flawless,26000
+Samsung,79999,2024,28,80,fair,expired,replaced,32200
+Samsung,134999,2023,43,68,fair,expired,flawless,42100
+Google Pixel,59999,2022,56,61,poor,expired,flawless,9600
+Apple,119900,2025,13,88,poor,expired,flawless,66800
+Xiaomi,29999,2025,21,87,fair,expired,flawless,14700
+Nothing,39999,2022,57,61,fair,expired,flawless,6900
+Samsung,79999,2023,38,76,poor,expired,flawless,24700
+Nothing,39999,2024,30,82,excellent,expired,flawless,18700
+OnePlus,39999,2022,54,62,poor,expired,replaced,6300
+Apple,144900,2022,58,63,poor,expired,flawless,38900
+Nothing,64999,2023,42,74,good,expired,flawless,19000
+Vivo,39999,2024,26,77,good,expired,flawless,19000
+Xiaomi,49999,2023,42,70,poor,expired,flawless,10100
+Apple,119900,2024,26,78,poor,expired,flawless,53300
+Samsung,164999,2024,29,81,good,expired,flawless,84400
+Vivo,29999,2024,27,83,fair,expired,flawless,11800
+Samsung,79999,2024,32,76,good,expired,flawless,39000
+Xiaomi,39999,2022,54,64,good,expired,cracked,5600
+Vivo,29999,2023,44,71,fair,expired,flawless,7200
+Vivo,39999,2025,16,88,poor,expired,flawless,18600
+Google Pixel,124999,2025,17,92,poor,expired,flawless,58600
+Samsung,164999,2024,25,85,fair,expired,flawless,86400
+Apple,89900,2024,26,81,poor,expired,flawless,38800
+Samsung,69999,2025,18,89,excellent,expired,flawless,52200
+Apple,79900,2024,28,81,excellent,expired,flawless,53500
+OnePlus,69999,2025,15,92,excellent,expired,flawless,55400
+Xiaomi,49999,2025,14,89,fair,expired,replaced,26100
+Xiaomi,29999,2025,14,93,excellent,expired,flawless,22400
+Apple,144900,2024,28,82,good,expired,flawless,89300
+Xiaomi,64999,2022,55,57,poor,expired,flawless,9400
+Apple,159900,2024,28,77,fair,applecare,flawless,94100
+Nothing,64999,2023,44,67,good,expired,flawless,18300
+Apple,79900,2024,28,79,excellent,expired,flawless,56300
+Xiaomi,29999,2025,17,87,fair,expired,flawless,16200
+Nothing,29999,2024,29,80,poor,expired,flawless,9400
+Google Pixel,124999,2024,27,84,fair,expired,flawless,53900
+Apple,89900,2025,22,88,fair,expired,flawless,56100
+Google Pixel,124999,2025,15,90,poor,expired,flawless,61600
+Xiaomi,29999,2025,17,85,poor,expired,flawless,13500
+Samsung,134999,2022,51,67,excellent,expired,cracked,28800
+Google Pixel,79999,2022,58,62,fair,expired,flawless,15100
+Samsung,109999,2024,31,78,good,expired,flawless,54600
+Google Pixel,106999,2022,53,65,good,expired,flawless,27400
+Samsung,69999,2022,51,67,good,expired,flawless,21800
+Vivo,29999,2024,30,83,fair,expired,flawless,11300
+Nothing,39999,2023,42,67,good,expired,replaced,9700
+Xiaomi,39999,2024,32,74,excellent,expired,flawless,16300
+Google Pixel,59999,2025,19,84,fair,expired,flawless,30700
+OnePlus,49999,2023,45,66,poor,expired,flawless,10800
+OnePlus,64999,2023,39,71,fair,expired,flawless,19500
+Nothing,49999,2024,27,85,excellent,expired,flawless,27800
+Samsung,69999,2024,34,72,excellent,expired,flawless,32800
+OnePlus,69999,2023,46,63,poor,expired,flawless,14600
+Samsung,124999,2025,17,85,excellent,expired,flawless,96400
+Samsung,79999,2024,34,77,fair,expired,flawless,31900
+OnePlus,49999,2022,54,65,excellent,expired,flawless,13900
+Apple,144900,2024,31,80,good,expired,flawless,89000
+Nothing,39999,2024,28,83,poor,expired,flawless,12500
+Apple,129900,2025,21,84,good,expired,replaced,77100
+Vivo,29999,2025,17,85,poor,expired,flawless,13500
+Vivo,29999,2025,18,89,excellent,expired,flawless,20400
+Google Pixel,106999,2025,21,82,good,expired,flawless,60900
+OnePlus,49999,2024,27,85,poor,expired,flawless,19300
+Vivo,64999,2025,21,83,good,expired,flawless,34300
+Google Pixel,106999,2024,34,80,poor,expired,flawless,30400
+OnePlus,64999,2022,55,57,poor,expired,flawless,11600
+Vivo,64999,2023,37,72,poor,expired,flawless,14400
+Xiaomi,29999,2022,52,66,fair,expired,cracked,3700
+Xiaomi,39999,2025,13,94,good,expired,flawless,28100
+Google Pixel,124999,2024,27,85,fair,expired,flawless,59100
+Nothing,64999,2024,34,75,good,expired,flawless,25000
+OnePlus,69999,2024,28,81,poor,expired,flawless,24700
+Nothing,29999,2024,29,83,poor,expired,flawless,9400
+Vivo,29999,2023,41,71,excellent,expired,flawless,9800
+Nothing,39999,2025,16,92,fair,expired,cracked,14700
+Samsung,164999,2023,37,78,good,expired,replaced,63100
+Google Pixel,59999,2022,51,68,good,expired,flawless,15900
+Google Pixel,106999,2025,16,89,fair,expired,flawless,61400
+Xiaomi,29999,2023,45,66,poor,expired,flawless,5400
+Vivo,39999,2025,20,86,excellent,expired,cracked,16400
+OnePlus,69999,2024,32,75,poor,expired,flawless,21900
+Nothing,39999,2025,17,84,fair,expired,flawless,20700
+Samsung,134999,2025,19,87,excellent,expired,flawless,98500
+Samsung,79999,2025,18,83,fair,expired,replaced,39200
+OnePlus,64999,2022,53,61,excellent,expired,flawless,18400
+Nothing,49999,2024,26,82,good,expired,flawless,23700
+Google Pixel,124999,2024,31,82,good,expired,flawless,56500
+Vivo,64999,2022,57,64,fair,expired,flawless,11100
+Vivo,39999,2023,46,65,fair,expired,flawless,9200
+Google Pixel,124999,2022,57,56,poor,expired,flawless,19700
+Apple,159900,2025,17,84,poor,expired,flawless,79500
+Apple,159900,2025,18,84,excellent,expired,flawless,124000
+OnePlus,49999,2025,15,91,fair,expired,flawless,31300
+Google Pixel,79999,2025,14,91,excellent,expired,flawless,62000
+Samsung,69999,2023,37,74,poor,expired,flawless,19600
+Samsung,79999,2025,18,87,good,expired,cracked,35000
+Vivo,39999,2022,52,60,excellent,expired,flawless,10100
+Vivo,29999,2022,52,65,poor,expired,flawless,4800
+Vivo,49999,2022,51,63,fair,expired,flawless,10300
+Xiaomi,49999,2023,43,69,excellent,expired,flawless,15400
+Google Pixel,124999,2022,54,66,fair,expired,flawless,26000
+Samsung,79999,2025,16,88,good,expired,flawless,57300
+Google Pixel,79999,2023,43,69,good,expired,flawless,25300
+Vivo,39999,2024,26,77,fair,expired,flawless,16500
+Vivo,39999,2022,52,66,good,expired,flawless,9300
+Samsung,164999,2023,38,76,good,expired,flawless,70800
+OnePlus,69999,2024,31,82,fair,expired,cracked,18500
+Google Pixel,106999,2022,56,59,fair,expired,flawless,21700
+Samsung,109999,2023,37,78,poor,expired,replaced,29000
+Xiaomi,49999,2023,44,69,poor,expired,flawless,9600
+OnePlus,69999,2023,39,70,excellent,expired,flawless,26400
+Vivo,64999,2022,49,63,good,expired,flawless,15300
+Xiaomi,29999,2025,18,90,poor,expired,cracked,8300
+Apple,119900,2024,33,72,poor,expired,flawless,43300
+Samsung,134999,2023,46,67,fair,expired,flawless,38200
+Google Pixel,79999,2025,22,83,fair,expired,flawless,38800
+Vivo,64999,2022,50,67,poor,expired,flawless,10800
+Apple,159900,2025,19,87,excellent,expired,cracked,87300
+Google Pixel,59999,2024,25,82,excellent,expired,flawless,33500
+Samsung,69999,2023,43,69,good,expired,flawless,25300
+Nothing,39999,2024,31,75,fair,expired,flawless,14900
+OnePlus,39999,2025,18,87,poor,expired,cracked,12100
+Google Pixel,124999,2023,46,64,fair,expired,flawless,30600
+Samsung,164999,2025,15,91,fair,expired,flawless,106800
+Google Pixel,59999,2024,29,77,excellent,expired,flawless,31200
+Xiaomi,29999,2025,14,87,fair,expired,flawless,18200
+Vivo,49999,2025,13,92,poor,expired,flawless,24500
+Samsung,79999,2023,43,67,fair,expired,flawless,23900
+Google Pixel,106999,2024,31,81,excellent,expired,flawless,53700
+Google Pixel,59999,2023,44,67,fair,expired,flawless,15600
+Xiaomi,64999,2025,18,88,poor,expired,flawless,28300
+Nothing,49999,2023,44,67,poor,expired,cracked,6100
+Xiaomi,64999,2023,42,70,poor,expired,cracked,8200
+Xiaomi,29999,2023,45,71,good,expired,flawless,8200
+Apple,89900,2025,20,86,good,expired,flawless,68300
+Apple,129900,2025,22,86,poor,expired,flawless,66900
+Xiaomi,39999,2022,50,66,good,expired,flawless,9600
+Nothing,64999,2025,18,84,excellent,expired,cracked,26700
+Xiaomi,49999,2023,44,71,poor,expired,flawless,9200
+Apple,79900,2024,31,75,good,expired,flawless,47000
+Google Pixel,59999,2024,32,80,poor,expired,flawless,18700
+Apple,159900,2022,54,59,good,expired,flawless,64100
+OnePlus,49999,2025,20,88,good,expired,flawless,31600
+Apple,144900,2023,44,71,poor,applecare,replaced,44300
+Vivo,29999,2022,58,63,good,expired,flawless,5900
+OnePlus,64999,2025,21,87,poor,expired,flawless,28600
+Xiaomi,29999,2023,41,69,fair,expired,flawless,7500
+Nothing,64999,2023,45,70,good,expired,flawless,17400
+Xiaomi,39999,2023,45,71,fair,expired,replaced,8100
+Vivo,64999,2024,25,80,good,expired,flawless,31500
+Google Pixel,124999,2025,20,89,poor,expired,flawless,54800
+Samsung,109999,2024,25,81,fair,expired,flawless,53200
+Vivo,29999,2025,21,82,fair,expired,flawless,14100
+Vivo,39999,2025,21,87,excellent,expired,flawless,25500
+OnePlus,39999,2022,56,59,good,expired,flawless,9900
+Google Pixel,79999,2023,46,66,good,expired,flawless,23200
+Xiaomi,49999,2023,42,70,fair,expired,replaced,11100
+OnePlus,49999,2023,39,70,fair,expired,flawless,15400
+Google Pixel,106999,2023,46,69,poor,expired,flawless,21300
+Nothing,64999,2024,30,82,fair,expired,flawless,24800
+Apple,79900,2025,18,91,poor,applecare,flawless,46000
+OnePlus,64999,2024,29,83,good,expired,flawless,32200
+Vivo,29999,2022,49,68,excellent,expired,flawless,7900
+Google Pixel,79999,2022,55,59,fair,expired,flawless,16900
+Apple,79900,2024,29,80,good,applecare,flawless,54800
+Vivo,29999,2023,43,66,excellent,expired,flawless,9100
+Samsung,69999,2025,13,91,excellent,expired,flawless,58100
+Samsung,164999,2025,14,87,excellent,expired,flawless,133000
+Google Pixel,59999,2023,39,76,excellent,expired,flawless,25300
+Nothing,64999,2023,43,68,excellent,expired,flawless,20200
+Google Pixel,106999,2024,31,76,good,expired,flawless,47400
+Xiaomi,49999,2024,25,81,good,expired,flawless,24700
+Vivo,64999,2023,44,66,good,expired,flawless,17400
+Apple,89900,2024,30,81,poor,expired,flawless,38800
+Vivo,29999,2022,49,61,fair,expired,flawless,6500
+Google Pixel,124999,2024,33,78,poor,expired,flawless,37400
+Samsung,109999,2024,26,78,good,expired,flawless,59500
+Nothing,64999,2022,53,61,excellent,expired,replaced,13500
+Xiaomi,39999,2022,53,59,excellent,expired,flawless,9500
+OnePlus,64999,2024,27,79,fair,expired,flawless,27700
+Vivo,29999,2025,17,88,excellent,expired,flawless,20900
+Google Pixel,79999,2023,42,70,excellent,expired,cracked,17300
+Vivo,29999,2022,52,66,fair,expired,flawless,5800
+Vivo,64999,2022,57,59,fair,expired,flawless,11500
+OnePlus,64999,2022,58,56,excellent,expired,cracked,11200
+Google Pixel,106999,2022,56,60,fair,expired,flawless,20900
+Samsung,109999,2024,34,75,poor,expired,flawless,35800
+Vivo,39999,2023,45,66,excellent,expired,cracked,7500
+Vivo,29999,2022,54,64,fair,expired,flawless,5600
+Apple,79900,2023,41,67,good,expired,flawless,37300
+Nothing,29999,2022,58,63,good,expired,cracked,3700
+Nothing,49999,2023,40,72,fair,expired,flawless,13300
+OnePlus,49999,2025,17,85,good,expired,flawless,33900
+Samsung,124999,2022,51,67,fair,expired,replaced,29600
+Samsung,124999,2025,17,88,excellent,expired,cracked,61000
+Nothing,49999,2022,52,61,excellent,expired,flawless,12400
+Apple,89900,2024,29,75,poor,expired,flawless,39000
+Samsung,69999,2022,49,64,good,expired,flawless,22000
+Nothing,49999,2022,58,56,excellent,expired,cracked,6900
+Samsung,69999,2022,54,58,poor,expired,cracked,8900
+Nothing,29999,2025,20,88,poor,expired,flawless,12700
+OnePlus,49999,2024,32,73,good,expired,flawless,20800
+Google Pixel,106999,2022,50,67,good,expired,cracked,17900
+Vivo,49999,2022,55,64,poor,expired,flawless,7300
+Google Pixel,59999,2024,27,82,good,expired,flawless,29900
+Apple,119900,2025,21,84,good,applecare,flawless,88400
+Vivo,64999,2022,52,64,good,expired,replaced,13000
+Nothing,29999,2024,34,77,good,expired,flawless,11900
+Google Pixel,124999,2024,27,77,excellent,expired,flawless,65700
+Google Pixel,79999,2022,54,60,fair,expired,flawless,17200
+OnePlus,49999,2022,49,63,excellent,expired,flawless,15600
+Nothing,29999,2025,22,85,fair,expired,flawless,15000
+Google Pixel,79999,2025,18,91,fair,expired,flawless,45900
+Google Pixel,79999,2024,29,77,excellent,expired,flawless,42100
+Xiaomi,49999,2022,51,63,excellent,expired,cracked,8000
+OnePlus,39999,2024,27,82,poor,expired,flawless,14200
+OnePlus,39999,2024,26,77,poor,expired,flawless,14700
+Google Pixel,106999,2025,19,90,poor,expired,flawless,48000
+Xiaomi,64999,2023,39,69,excellent,expired,replaced,19800
+Apple,129900,2024,27,79,excellent,expired,flawless,92700
+Google Pixel,79999,2022,55,63,good,expired,flawless,19600
+Google Pixel,106999,2024,29,78,excellent,expired,flawless,55600
+Google Pixel,106999,2023,37,70,poor,expired,cracked,16800
+Google Pixel,59999,2023,38,72,good,expired,flawless,20600
+Apple,129900,2024,31,81,fair,applecare,flawless,72900
+Google Pixel,124999,2024,27,77,fair,expired,flawless,52300
+OnePlus,39999,2022,51,61,fair,expired,flawless,9600
+Xiaomi,64999,2022,55,65,poor,expired,flawless,9300
+Vivo,39999,2022,57,57,poor,expired,flawless,5500
+Samsung,69999,2023,39,74,excellent,expired,cracked,18400
+Xiaomi,29999,2024,30,76,poor,expired,flawless,9200
+Xiaomi,64999,2025,13,87,poor,expired,cracked,20400
+Apple,79900,2022,58,59,fair,expired,flawless,26300
+Xiaomi,39999,2025,13,90,poor,expired,flawless,19700
+Google Pixel,106999,2022,55,60,excellent,expired,flawless,28700
+Apple,119900,2024,29,79,poor,expired,flawless,50200
+OnePlus,64999,2025,18,89,excellent,expired,flawless,48600
+Google Pixel,106999,2025,21,81,good,expired,flawless,59900
+Samsung,79999,2022,51,63,excellent,expired,flawless,27600
+Nothing,49999,2023,41,74,poor,expired,flawless,10100
+Google Pixel,124999,2025,15,93,fair,expired,replaced,66300
+Nothing,29999,2022,53,64,excellent,expired,flawless,7400
+Samsung,164999,2023,40,71,fair,expired,flawless,54700
+Vivo,39999,2022,56,58,excellent,expired,replaced,8000
+Nothing,64999,2024,31,79,poor,expired,replaced,16700
+Vivo,29999,2025,22,80,fair,expired,flawless,13600
+OnePlus,64999,2024,30,79,fair,expired,flawless,27400
+Vivo,39999,2025,18,83,poor,expired,replaced,13800
+Nothing,39999,2022,58,60,good,expired,flawless,7900
+Xiaomi,39999,2024,27,81,excellent,expired,replaced,18000
+Xiaomi,29999,2023,42,69,fair,expired,flawless,7400
+Vivo,49999,2024,30,79,poor,expired,flawless,15300
+Xiaomi,39999,2022,56,64,excellent,expired,flawless,9000
+Vivo,39999,2023,39,73,poor,expired,cracked,5400
+Apple,159900,2025,18,85,fair,expired,flawless,104400
+Vivo,39999,2023,46,70,excellent,expired,flawless,11600
+Google Pixel,124999,2025,20,82,excellent,expired,flawless,80900
+OnePlus,39999,2023,37,73,good,expired,flawless,14300
+Xiaomi,29999,2024,27,77,fair,expired,flawless,12000
+Xiaomi,39999,2024,31,79,poor,expired,flawless,11400
+Vivo,39999,2025,13,89,good,expired,flawless,28300
+Samsung,164999,2022,54,58,poor,expired,flawless,33300
+Xiaomi,29999,2022,50,61,excellent,expired,flawless,7700
+OnePlus,49999,2025,15,85,fair,expired,flawless,30800
+OnePlus,39999,2023,43,73,excellent,expired,flawless,14200
+Xiaomi,39999,2023,41,72,poor,expired,cracked,5200
+Samsung,79999,2025,18,83,excellent,expired,flawless,56900
+Nothing,29999,2025,15,93,excellent,expired,flawless,22400
+Google Pixel,124999,2024,29,75,excellent,expired,flawless,66100
+OnePlus,39999,2024,31,75,excellent,expired,flawless,20700
+Samsung,124999,2024,30,79,excellent,expired,flawless,68300
+Google Pixel,106999,2025,20,88,poor,expired,flawless,46900
+Apple,89900,2023,37,71,poor,expired,flawless,31200
+Samsung,134999,2025,18,83,good,expired,flawless,83400
+Google Pixel,59999,2025,13,90,fair,expired,flawless,38100
+Vivo,29999,2023,42,72,good,expired,flawless,8700
+Google Pixel,59999,2023,45,64,good,expired,flawless,18100
+Apple,89900,2025,18,88,fair,applecare,cracked,41800
+Vivo,64999,2023,38,76,poor,expired,flawless,16000
+Apple,79900,2025,13,92,poor,applecare,flawless,50800
+Vivo,39999,2024,33,79,fair,expired,flawless,14200
+Vivo,64999,2025,18,88,poor,expired,cracked,17700
+OnePlus,64999,2024,29,76,excellent,expired,flawless,35400
+Nothing,49999,2025,14,89,good,expired,flawless,34100
+Google Pixel,59999,2023,42,72,excellent,expired,flawless,20800
+Nothing,29999,2023,44,73,excellent,expired,flawless,9100
+Xiaomi,39999,2023,46,65,excellent,expired,flawless,11600
+OnePlus,49999,2025,19,86,poor,expired,flawless,22400
+Samsung,134999,2023,43,73,fair,expired,flawless,42500
+Nothing,39999,2023,40,72,fair,expired,flawless,10600
+Samsung,109999,2024,26,85,poor,expired,flawless,46300
+Xiaomi,29999,2024,31,82,excellent,expired,flawless,13500
+Apple,89900,2023,41,71,fair,applecare,replaced,34500
+Xiaomi,64999,2022,54,59,good,expired,cracked,8900
+Nothing,64999,2022,55,63,fair,expired,replaced,10100
+Vivo,49999,2025,16,92,good,expired,flawless,33700
+Apple,159900,2023,39,76,excellent,expired,replaced,81100
+Xiaomi,49999,2024,25,85,good,expired,replaced,23100
+Vivo,49999,2024,32,74,fair,expired,flawless,15900
+Vivo,64999,2023,43,66,fair,expired,flawless,16000
+OnePlus,49999,2024,29,83,poor,expired,replaced,14600
+Nothing,49999,2023,37,76,excellent,expired,cracked,12700
+Xiaomi,64999,2024,33,79,excellent,expired,flawless,28200
+Xiaomi,39999,2022,50,69,excellent,expired,cracked,6800
+Vivo,39999,2025,14,94,poor,expired,flawless,18700
+Google Pixel,59999,2024,25,79,excellent,expired,flawless,34000
+Xiaomi,64999,2023,41,73,poor,expired,flawless,12900
+Nothing,29999,2022,57,57,excellent,expired,flawless,6600
+OnePlus,39999,2024,34,76,poor,expired,flawless,12200
+Google Pixel,79999,2023,45,66,poor,expired,flawless,16100
+Nothing,39999,2024,25,79,excellent,expired,flawless,21300
+Xiaomi,39999,2022,53,63,good,expired,flawless,9000
+Samsung,79999,2023,39,72,good,expired,cracked,19900
+Vivo,29999,2025,21,85,excellent,expired,cracked,12300
+OnePlus,49999,2024,27,78,fair,expired,flawless,21700
+Google Pixel,106999,2024,34,74,fair,expired,flawless,34200
+OnePlus,69999,2023,40,72,fair,expired,flawless,20700
+Google Pixel,106999,2025,20,86,poor,expired,cracked,28800
+OnePlus,49999,2023,45,68,excellent,expired,flawless,17400
+Nothing,64999,2022,58,58,excellent,expired,flawless,14500
+Google Pixel,124999,2023,42,69,fair,expired,flawless,34200
+Google Pixel,59999,2024,33,75,good,expired,flawless,25300
+Xiaomi,49999,2023,44,65,good,expired,replaced,11800
+Apple,119900,2023,45,70,poor,expired,cracked,23600
+Nothing,39999,2024,29,81,poor,expired,flawless,12500
+Apple,89900,2024,31,82,poor,expired,flawless,37300
+Xiaomi,39999,2022,57,63,good,expired,cracked,5100
+Samsung,109999,2023,39,69,good,expired,flawless,42500
+Google Pixel,79999,2025,20,84,poor,expired,flawless,31900
+Samsung,69999,2023,45,66,excellent,expired,flawless,26300
+Google Pixel,59999,2022,53,61,poor,expired,flawless,10100
+Vivo,39999,2025,22,82,fair,expired,flawless,17900
+Google Pixel,124999,2022,52,65,good,expired,cracked,20700
+Xiaomi,29999,2025,15,87,poor,expired,flawless,14000
+Vivo,64999,2022,50,63,excellent,expired,flawless,16900
+Apple,129900,2025,16,90,fair,expired,flawless,87200
+Vivo,49999,2023,38,77,poor,expired,cracked,8000
+Apple,79900,2022,57,62,good,expired,flawless,30000
+Google Pixel,124999,2024,29,80,fair,expired,flawless,50700
+Vivo,49999,2025,15,93,poor,expired,flawless,23400
+Vivo,29999,2025,15,88,poor,expired,cracked,8900
+OnePlus,69999,2022,51,60,excellent,expired,flawless,21300
+Apple,89900,2022,53,63,excellent,expired,flawless,39800
+Nothing,29999,2024,34,74,poor,expired,cracked,4800
+Xiaomi,29999,2024,28,84,good,expired,flawless,13400
+Nothing,29999,2022,51,64,poor,expired,flawless,4800
+Samsung,69999,2022,50,69,fair,expired,flawless,19200
+Samsung,124999,2023,44,65,fair,expired,flawless,36800
+Apple,79900,2024,30,83,fair,expired,flawless,43200
+Xiaomi,49999,2025,16,91,poor,expired,flawless,22400
+Google Pixel,106999,2023,40,74,fair,expired,flawless,30100
+OnePlus,64999,2022,55,58,good,expired,flawless,16100
+Xiaomi,39999,2024,27,84,good,expired,flawless,18900
+Samsung,79999,2023,40,73,good,expired,flawless,30300
+Nothing,29999,2025,22,88,excellent,expired,flawless,18500
+Xiaomi,39999,2024,32,81,fair,expired,cracked,8900
+Xiaomi,29999,2025,20,90,fair,expired,flawless,15700
+Google Pixel,124999,2022,57,61,excellent,expired,flawless,31100
+Apple,144900,2024,30,79,good,expired,cracked,55700
+Samsung,79999,2025,19,88,fair,expired,flawless,46200
+Samsung,164999,2023,46,66,excellent,expired,flawless,61100
+Vivo,39999,2025,16,86,poor,expired,replaced,15500
+Vivo,49999,2024,32,77,excellent,expired,flawless,22000
+Vivo,29999,2024,32,80,fair,expired,flawless,10700
+Vivo,29999,2024,30,81,excellent,expired,flawless,14600
+Samsung,109999,2023,41,72,poor,expired,flawless,27800
+OnePlus,49999,2025,15,90,poor,expired,flawless,23800
+Samsung,109999,2024,28,81,fair,expired,flawless,49800
+Google Pixel,124999,2024,34,78,good,expired,flawless,51500
+Samsung,79999,2024,26,79,poor,expired,replaced,26400
+Apple,79900,2025,21,82,fair,expired,flawless,48100
+OnePlus,64999,2023,40,75,good,expired,flawless,24600
+Apple,129900,2024,30,82,fair,expired,flawless,69100
+Samsung,124999,2025,22,88,fair,expired,flawless,68000
+Apple,119900,2025,17,90,fair,applecare,cracked,58000
+Vivo,49999,2023,42,73,excellent,expired,flawless,15800
+Apple,144900,2025,17,87,excellent,expired,flawless,124300
+Google Pixel,124999,2023,39,74,good,expired,cracked,26500
+Vivo,49999,2024,29,81,good,expired,replaced,18700
+Google Pixel,124999,2025,17,87,fair,expired,cracked,44700
+Apple,89900,2024,29,82,excellent,applecare,replaced,57300
+Google Pixel,106999,2024,32,80,excellent,expired,flawless,50500
+Vivo,64999,2025,14,88,good,expired,flawless,45500
+Apple,129900,2023,43,68,excellent,applecare,flawless,70600
+Nothing,64999,2023,44,69,fair,expired,flawless,15000
+Xiaomi,64999,2022,53,62,good,expired,flawless,14700
+Samsung,164999,2022,52,65,fair,expired,replaced,37500
+Google Pixel,59999,2023,37,77,good,expired,flawless,23300
+Google Pixel,106999,2022,58,55,excellent,expired,flawless,26600
+Vivo,64999,2022,51,63,fair,expired,flawless,13000
+Samsung,109999,2022,55,59,fair,expired,flawless,26900
+OnePlus,49999,2025,16,92,fair,expired,flawless,29500
+Vivo,39999,2023,38,76,fair,expired,flawless,12300
+Vivo,29999,2025,15,90,good,expired,flawless,20300
+Xiaomi,64999,2025,16,92,good,expired,flawless,42900
+Apple,159900,2022,57,57,excellent,expired,flawless,66600
+Google Pixel,59999,2023,38,75,poor,expired,flawless,16200
+Apple,159900,2022,52,66,excellent,expired,flawless,73200
+Google Pixel,106999,2024,25,86,excellent,expired,flawless,64000
+Samsung,164999,2022,50,64,poor,expired,cracked,22400
+Nothing,64999,2023,45,65,fair,expired,flawless,15000
+Apple,144900,2023,39,74,fair,expired,flawless,62100
+Xiaomi,64999,2024,30,81,fair,expired,flawless,23800
+Vivo,64999,2024,30,82,poor,expired,flawless,20000
+Xiaomi,39999,2022,57,60,excellent,expired,flawless,8700
+OnePlus,49999,2022,53,59,excellent,expired,flawless,14200
+OnePlus,64999,2023,40,72,excellent,expired,flawless,24200
+Apple,89900,2024,32,80,excellent,expired,cracked,37200
+Vivo,49999,2022,54,64,poor,expired,flawless,7400
+Nothing,29999,2022,55,61,excellent,expired,flawless,6800
+Xiaomi,29999,2023,39,74,poor,expired,replaced,5700
+Samsung,69999,2023,42,73,excellent,expired,replaced,24200
+Vivo,64999,2023,39,76,good,expired,flawless,22600
+Xiaomi,29999,2023,40,72,poor,expired,flawless,6300
+Apple,119900,2025,19,87,good,expired,flawless,88900
+OnePlus,49999,2025,22,87,excellent,expired,replaced,28600
+Nothing,29999,2022,50,64,good,expired,cracked,4600
+OnePlus,39999,2025,20,87,good,expired,cracked,16500
+Xiaomi,39999,2025,22,80,poor,expired,flawless,14300
+Vivo,64999,2024,25,78,excellent,expired,flawless,35100
+Nothing,29999,2024,26,81,poor,expired,flawless,9900
+Nothing,64999,2022,54,66,excellent,expired,replaced,13500
+Nothing,39999,2022,49,69,fair,expired,flawless,8600
+Apple,119900,2024,30,79,good,expired,flawless,73200
+Google Pixel,106999,2022,57,59,good,expired,flawless,24600
+Apple,159900,2025,21,84,poor,applecare,replaced,74000
+OnePlus,49999,2025,21,84,good,expired,flawless,28300
+Nothing,39999,2023,43,67,fair,expired,flawless,10000
+Apple,89900,2023,42,66,fair,expired,flawless,35800

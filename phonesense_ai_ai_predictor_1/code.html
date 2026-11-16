@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"outline":"#8d90a0","on-tertiary":"#002e6a","on-secondary":"#00363e","inverse-surface":"#d9e3f7","surface-variant":"#2c3545","primary-fixed":"#dbe1ff","on-surface":"#d9e3f7","outline-variant":"#434655","surface-container":"#16202f","error":"#ffb4ab","inverse-on-surface":"#273140","surface-bright":"#303a49","surface-container-lowest":"#050e1c","on-primary":"#002a78","on-tertiary-fixed-variant":"#004395","primary":"#b4c5ff","surface":"#0a1422","on-secondary-container":"#005763","surface-dim":"#0a1422","on-error":"#690005","error-container":"#93000a","on-secondary-fixed-variant":"#004e59","surface-container-high":"#212a39","on-tertiary-fixed":"#001a42","surface-container-highest":"#2c3545","on-surface-variant":"#c3c6d7","primary-container":"#2563eb","secondary":"#86ecff","inverse-primary":"#0053db","tertiary-fixed":"#d8e2ff","secondary-container":"#00d4ee","on-secondary-fixed":"#001f24","secondary-fixed":"#9fefff","on-primary-fixed-variant":"#003ea8","primary-fixed-dim":"#b4c5ff","on-primary-container":"#eeefff","tertiary":"#adc6ff","on-background":"#d9e3f7","tertiary-fixed-dim":"#adc6ff","background":"#0a1422","tertiary-container":"#0f69dc","secondary-fixed-dim":"#18daf4","surface-container-low":"#121c2a","on-tertiary-container":"#edf0ff","surface-tint":"#b4c5ff","on-primary-fixed":"#00174b","on-error-container":"#ffdad6"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-2xs":"0.25rem","space-sm":"0.75rem","space-xs":"0.5rem","gutter":"1.25rem","margin-desktop":"3rem","margin-tablet":"2rem","space-xl":"2rem","space-md":"1rem","gutter-desktop":"1.5rem","margin":"1rem","space-3xl":"4.5rem","space-2xl":"3rem","space-lg":"1.5rem"},fontFamily:{"display-hero":["Inter"],"display-hero-mobile":["Inter"],"headline-md":["Inter"],"body-md":["Inter"],"headline-lg":["Inter"],"headline-sm":["Inter"],"headline-lg-mobile":["Inter"],"metric-lg":["JetBrains Mono"],"metric-xl":["JetBrains Mono"],"label-mono":["JetBrains Mono"],"label-ui":["Inter"],"body-sm":["Inter"],"metric-md":["JetBrains Mono"],"body-lg":["Inter"]},fontSize:{"display-hero":["48px",{lineHeight:"56px",letterSpacing:"-0.03em",fontWeight:"700"}],"display-hero-mobile":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-md":["24px",{lineHeight:"32px",letterSpacing:"-0.015em",fontWeight:"600"}],"body-md":["14px",{lineHeight:"20px",letterSpacing:"0em",fontWeight:"400"}],"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"600"}],"headline-sm":["18px",{lineHeight:"26px",letterSpacing:"-0.01em",fontWeight:"600"}],"headline-lg-mobile":["24px",{lineHeight:"32px",letterSpacing:"-0.015em",fontWeight:"600"}],"metric-lg":["24px",{lineHeight:"30px",letterSpacing:"-0.03em",fontWeight:"600"}],"metric-xl":["36px",{lineHeight:"44px",letterSpacing:"-0.04em",fontWeight:"700"}],"label-mono":["11px",{lineHeight:"16px",letterSpacing:"0.06em",fontWeight:"500"}],"label-ui":["12px",{lineHeight:"16px",letterSpacing:"0.01em",fontWeight:"500"}],"body-sm":["12px",{lineHeight:"18px",letterSpacing:"0.005em",fontWeight:"400"}],"metric-md":["16px",{lineHeight:"22px",letterSpacing:"-0.02em",fontWeight:"500"}],"body-lg":["16px",{lineHeight:"24px",letterSpacing:"-0.005em",fontWeight:"400"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased selection:bg-secondary selection:text-on-secondary-fixed"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="h-20 w-full px-gutter md:px-gutter-desktop max-w-[1440px] mx-auto flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm shrink-0"><img alt="PhoneSense AI Emblem" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1UzqCrV9rdYLJ0jcuGChUg-uyyQ008-Hn55Gbk559XYA2GdnbJU250bhXbj8cuFQGq5uHtisxEpBhV9AKj8Mrz-KSETnqWwGp2xPlOla_nZHVx4tkGIcw0YT-BYdu_zhRcJW6UhlIir5LdOMgnKNUSpIh4gCdJbLeKwsMwCya_SeEnqqQwEeG5jJos385Ab9sESaBiJtWFSbR4aObayd1Hx5m7M63n-2Fbw23xhF6-dNQ"/><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold">PhoneSense AI</span><span class="font-label-mono text-label-mono px-space-xs py-0.5 rounded-full bg-surface-container-high text-secondary uppercase tracking-wider">v2.4 Neural</span></div></div><nav class="hidden lg:flex items-center gap-space-xs px-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="px-space-sm py-space-xs rounded-lg text-on-surface-variant font-label-ui text-label-ui transition-colors hover:text-on-surface hover:bg-surface-container-high" data-path="home" href="#">Home</a><a aria-current="page" class="px-space-sm py-space-xs transition-colors bg-primary-container text-on-primary-container font-semibold rounded-lg" data-path="ai-predictor" href="#">AI Predictor</a><a class="px-space-sm py-space-xs rounded-lg text-on-surface-variant font-label-ui text-label-ui transition-colors hover:text-on-surface hover:bg-surface-container-high" data-path="explore-phones" href="#">Explore Phones</a><a class="px-space-sm py-space-xs rounded-lg text-on-surface-variant font-label-ui text-label-ui transition-colors hover:text-on-surface hover:bg-surface-container-high" data-path="compare" href="#">Compare</a><a class="px-space-sm py-space-xs rounded-lg text-on-surface-variant font-label-ui text-label-ui transition-colors hover:text-on-surface hover:bg-surface-container-high" data-path="price-trends" href="#">Price Trends</a><a class="px-space-sm py-space-xs rounded-lg text-on-surface-variant font-label-ui text-label-ui transition-colors hover:text-on-surface hover:bg-surface-container-high" data-path="about" href="#">About</a></nav><div class="flex items-center gap-space-sm shrink-0"><button aria-label="Toggle glow theme" class="p-space-xs rounded-lg bg-surface-container-low text-on-surface-variant hover:text-secondary hover:bg-surface-container transition-colors flex items-center justify-center" type="button"><span class="material-symbols-outlined text-[20px]">tune</span></button><a class="hidden sm:inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-primary-container text-on-primary font-headline-sm text-label-ui font-semibold shadow-[0_0_16px_rgba(0,212,238,0.35)] transition-all hover:shadow-[0_0_24px_rgba(0,212,238,0.6)] hover:bg-inverse-primary" data-path="ai-predictor" href="#"><span class="material-symbols-outlined text-[18px] text-secondary">bolt</span><span>Get Price Prediction</span></a><div class="flex items-center gap-space-xs pl-space-xs"><div class="relative flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_0_8px_rgba(134,236,255,0.25)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDc4GYzG28jEwBRNjB6rpRYghYEJNbs_l5WIJju1u4Rc76CWsg49RBGor_SR0jzQnouTyji5fQLz1hUIz5rpBKOCsfQZZ3r0lBilQSowlE5-QZGqxL-z8O4NVmL5PwmVbtMagL9oMfdQDG2QqaWRFhPdmMNHeUcHHyWosJPLY7RVY3Y1L7IExm-be78DWfnxkf0W2bJfnSEyp3B4T1CeutMicm79Zg6q5g_flqzI6mP"/><span class="absolute bottom-0 right-0 w-2 h-2 rounded-full bg-secondary ring-2 ring-surface"></span></div></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Dynamic Atmospheric Glow Backdrop Elements -->
+<div class="relative w-full max-w-[1440px] mx-auto px-gutter md:px-gutter-desktop py-space-xl">
+<div class="absolute top-12 left-1/4 w-96 h-96 bg-primary-container/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<div class="absolute top-48 right-10 w-[420px] h-[420px] bg-secondary-container/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<!-- Header & Subtitle Block -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-2xl">
+<div class="flex flex-col gap-space-2xs max-w-2xl">
+<div class="flex items-center gap-space-xs mb-space-2xs">
+<span class="inline-flex w-2 h-2 rounded-full bg-secondary shadow-[0_0_8px_#00d4ee]"></span>
+<span class="font-label-mono text-label-mono text-secondary uppercase tracking-widest">Neural Pricing Engine v2.4</span>
+<span class="text-outline-variant font-label-mono text-label-mono">•</span>
+<span class="font-label-mono text-label-mono text-on-surface-variant">Real-Time Indian Market Ingestion</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight font-bold">
+          AI Price Predictor Studio
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Select an evaluation mode, configure hardware telemetry and device condition, and generate instant simulated valuation analytics.
+        </p>
+</div>
+<!-- Live Stream Status Chip -->
+<div class="flex items-center gap-space-sm bg-surface-container-high px-space-md py-space-xs rounded-xl self-start md:self-auto">
+<div class="flex flex-col">
+<span class="font-label-mono text-label-mono text-outline uppercase tracking-wider">Telemetry Latency</span>
+<span class="font-metric-md text-metric-md text-secondary">24ms <span class="text-on-surface-variant text-[11px]">| 99.4% Sync</span></span>
+</div>
+<div class="w-px h-8 bg-surface-variant"></div>
+<div class="flex items-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">hub</span>
+</div>
+</div>
+</div>
+<!-- Segmented Tab Selector with Neon Indicator -->
+<div class="w-full bg-surface-container-lowest p-1.5 rounded-xl shadow-md mb-space-2xl">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-1" id="modeTabContainer">
+<button class="relative flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded-lg font-label-mono text-label-mono text-on-surface-variant transition-all duration-200 hover:text-on-surface hover:bg-surface-container" id="tab-new" onclick="switchMode('new')" type="button">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>TAB 1: NEW MOBILE PRICE</span>
+</button>
+<button class="relative flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded-lg font-label-mono text-label-mono font-bold text-on-secondary-fixed bg-surface-container-high shadow-[0_0_18px_rgba(0,212,238,0.25)] transition-all duration-200" id="tab-used" onclick="switchMode('used')" type="button">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary shadow-[0_0_6px_#00d4ee]"></span>
+<span class="material-symbols-outlined text-[16px] text-secondary">devices</span>
+<span class="text-secondary">TAB 2: USED MOBILE RESALE PRICE</span>
+<span class="ml-1.5 px-1.5 py-0.5 rounded text-[9px] bg-secondary/20 text-secondary">DEFAULT DEMO</span>
+</button>
+<button class="relative flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded-lg font-label-mono text-label-mono text-on-surface-variant transition-all duration-200 hover:text-on-surface hover:bg-surface-container" id="tab-future" onclick="switchMode('future')" type="button">
+<span class="material-symbols-outlined text-[16px]">show_chart</span>
+<span>TAB 3: FUTURE PRICE PREDICTION</span>
+</button>
+</div>
+</div>
+<!-- Two-Column Glassmorphic Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- LEFT COLUMN: Parameters & Diagnostics Form -->
+<div class="lg:col-span-7 flex flex-col gap-space-lg bg-surface-container-low/80 backdrop-blur-xl p-space-lg md:p-space-xl rounded-xl shadow-xl">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[22px]">tune</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Device Diagnostics Matrix</h2>
+</div>
+<span class="font-label-mono text-label-mono text-outline uppercase tracking-wider">CONFIG 01/02</span>
+</div>
+<form class="flex flex-col gap-space-lg" id="pricingMatrixForm" onsubmit="event.preventDefault(); runPrediction();">
+<!-- Brand & Model Selectors -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-space-2xs">
+<label class="font-label-mono text-label-mono text-on-surface-variant uppercase tracking-wider flex items-center justify-between">
+<span>Supported Brand</span>
+<span class="text-secondary text-[10px]">11 BRANDS INDEXED</span>
+</label>
+<div class="relative">
+<select class="w-full h-11 px-space-md bg-surface-container-lowest text-on-surface font-body-md text-body-md rounded-lg appearance-none cursor-pointer focus:outline-none focus:bg-surface-container focus:shadow-[0_0_12px_rgba(0,212,238,0.25)] transition-all" id="brandSelect">
+<option selected="" value="Apple">Apple</option>
+<option value="Samsung">Samsung</option>
+<option value="OnePlus">OnePlus</option>
+<option value="Google Pixel">Google Pixel</option>
+<option value="Xiaomi">Xiaomi</option>
+<option value="Redmi">Redmi</option>
+<option value="Realme">Realme</option>
+<option value="Vivo">Vivo</option>
+<option value="Oppo">Oppo</option>
+<option value="Motorola">Motorola</option>
+<option value="Nothing">Nothing</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-3 top-3 text-outline text-[18px]">expand_more</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-2xs">
+<label class="font-label-mono text-label-mono text-on-surface-variant uppercase tracking-wider">Target Model Tier</label>
+<div class="relative">
+<select class="w-full h-11 px-space-md bg-surface-container-lowest text-on-surface font-body-md text-body-md rounded-lg appearance-none cursor-pointer focus:outline-none focus:bg-surface-container focus:shadow-[0_0_12px_rgba(0,212,238,0.25)] transition-all" id="modelSelect">
+<option selected="" value="iPhone 15 Pro">iPhone 15 Pro</option>
+<option value="iPhone 15 Pro Max">iPhone 15 Pro Max</option>
+<option value="iPhone 14 Pro">iPhone 14 Pro</option>
+<option value="Galaxy S24 Ultra">Galaxy S24 Ultra</option>
+<option value="Galaxy S23 Ultra">Galaxy S23 Ultra</option>
+<option value="Pixel 8 Pro">Pixel 8 Pro</option>
+<option value="OnePlus 12">OnePlus 12</option>
+<option value="Nothing Phone (2)">Nothing Phone (2)</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-3 top-3 text-outline text-[18px]">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Hardware Memory & Storage Specs -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- RAM Selector -->
+<div class="flex flex-col gap-space-2xs">
+<label class="font-label-mono text-label-mono text-on-surface-variant uppercase tracking-wider">RAM Allocation</label>
+<div class="grid grid-cols-4 gap-1.5 p-1 bg-surface-container-lowest rounded-lg">
+<button class="ram-pill py-2 text-center rounded font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface transition-colors" data-ram="6GB" onclick="selectRam('6GB')" type="button">6GB</button>
+<button class="ram-pill py-2 text-center rounded font-label-mono text-label-mono bg-primary-container text-on-primary font-bold shadow-[0_0_8px_rgba(37,99,235,0.4)] transition-colors" data-ram="8GB" onclick="selectRam('8GB')" type="button">8GB</button>
+<button class="ram-pill py-2 text-center rounded font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface transition-colors" data-ram="12GB" onclick="selectRam('12GB')" type="button">12GB</button>
+<button class="ram-pill py-2 text-center rounded font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface transition-colors" data-ram="16GB" onclick="selectRam('16GB')" type="button">16GB</button>
+</div>
+</div>
+<!-- Storage Selector -->
+<div class="flex flex-col gap-space-2xs">
+<label class="font-label-mono text-label-mono text-on-surface-variant uppercase tracking-wider">Storage Tier</label>
+<div class="grid grid-cols-4 gap-1.5 p-1 bg-surface-container-lowest rounded-lg">
+<button class="storage-pill py-2 text-center rounded font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface transition-colors" data-storage="128GB" onclick="selectStorage('128GB')" type="button">128GB</button>
+<button class="storage-pill py-2 text-center rounded font-label-mono text-label-mono bg-primary-container text-on-primary font-bold shadow-[0_0_8px_rgba(37,99,235,0.4)] transition-colors" data-storage="256GB" onclick="selectStorage('256GB')" type="button">256GB</button>
+<button class="storage-pill py-2 text-center rounded font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface transition-colors" data-storage="512GB" onclick="selectStorage('512GB')" type="button">512GB</button>
+<button class="storage-pill py-2 text-center rounded font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface transition-colors" data-storage="1TB" onclick="selectStorage('1TB')" type="button">1TB</button>
+</div>
+</div>
+</div>
+<!-- Purchase Price & Year -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-space-2xs">
+<label class="font-label-mono text-label-mono text-on-surface-variant uppercase tracking-wider">Original Invoice (INR)</label>
+<div class="relative flex items-center">
+<span class="absolute left-3 font-metric-md text-metric-md text-secondary">₹</span>
+<input class="w-full h-11 pl-8 pr- space-md bg-surface-container-lowest text-on-surface font-metric-md text-metric-md rounded-lg focus:outline-none focus:bg-surface-container focus:shadow-[0_0_12px_rgba(0,212,238,0.25)] transition-all" id="originalPriceInput" type="text" value="1,29,900"/>
+</div>
+</div>
+<div class="flex flex-col gap-space-2xs">
+<label class="font-label-mono text-label-mono text-on-surface-variant uppercase tracking-wider">Purchase Year</label>
+<div class="grid grid-cols-4 gap-1.5 p-1 bg-surface-container-lowest rounded-lg">
+<button class="year-pill py-2 text-center rounded font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface transition-colors" data-year="2022" onclick="selectYear('2022')" type="button">2022</button>
+<button class="year-pill py-2 text-center rounded font-label-mono text-label-mono bg-surface-container-high text-secondary font-bold transition-colors" data-year="2023" onclick="selectYear('2023')" type="button">2023</button>
+<button class="year-pill py-2 text-center rounded font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface transition-colors" data-year="2024" onclick="selectYear('2024')" type="button">2024</button>
+<button class="year-pill py-2 text-center rounded font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface transition-colors" data-year="2025" onclick="selectYear('2025')" type="button">2025</button>
+</div>
+</div>
+</div>
+<!-- Cosmetic Condition Radio Cards -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-mono text-label-mono text-on-surface-variant uppercase tracking-wider">Device Cosmetic Integrity</label>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-space-xs" id="conditionRadioGrid">
+<!-- Excellent -->
+<button class="condition-card flex flex-col p-space-sm bg-surface-container text-left rounded-lg shadow-[0_0_12px_rgba(0,212,238,0.2)] transition-all" id="cond-excellent" onclick="selectCondition('excellent')" type="button">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-mono text-label-mono font-bold text-secondary">EXCELLENT</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Flawless</span>
+<span class="font-label-mono text-[10px] text-outline mt-0.5">No signs of use</span>
+</button>
+<!-- Good -->
+<button class="condition-card flex flex-col p-space-sm bg-surface-container-lowest text-left rounded-lg transition-all hover:bg-surface-container" id="cond-good" onclick="selectCondition('good')" type="button">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-mono text-label-mono text-on-surface-variant font-medium">GOOD</span>
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface">Micro Scratches</span>
+<span class="font-label-mono text-[10px] text-outline mt-0.5">Normal pocket rub</span>
+</button>
+<!-- Fair -->
+<button class="condition-card flex flex-col p-space-sm bg-surface-container-lowest text-left rounded-lg transition-all hover:bg-surface-container" id="cond-fair" onclick="selectCondition('fair')" type="button">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-mono text-label-mono text-on-surface-variant font-medium">FAIR</span>
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface">Visible Wear</span>
+<span class="font-label-mono text-[10px] text-outline mt-0.5">Edge scuffs/fades</span>
+</button>
+<!-- Poor -->
+<button class="condition-card flex flex-col p-space-sm bg-surface-container-lowest text-left rounded-lg transition-all hover:bg-surface-container" id="cond-poor" onclick="selectCondition('poor')" type="button">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-mono text-label-mono text-on-surface-variant font-medium">POOR</span>
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface">Dent / Chip</span>
+<span class="font-label-mono text-[10px] text-outline mt-0.5">Heavy degradation</span>
+</button>
+</div>
+</div>
+<!-- Battery Health Interactive Slider -->
+<div class="flex flex-col gap-space-2xs bg-surface-container-lowest p-space-md rounded-xl">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">battery_charging_80</span>
+<label class="font-label-mono text-label-mono text-on-surface uppercase tracking-wider font-semibold">Battery Capacity Retained</label>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-container text-secondary">
+<span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_6px_#00d4ee]"></span>
+<span class="font-metric-md text-metric-md font-bold" id="batteryValDisplay">87%</span>
+<span class="font-label-mono text-[10px] text-on-surface-variant uppercase">OPTIMAL</span>
+</div>
+</div>
+<input class="w-full h-2 bg-surface-container-high rounded-lg appearance-none cursor-pointer accent-secondary mt-space-xs focus:outline-none" id="batterySlider" max="100" min="50" oninput="updateBattery(this.value)" type="range" value="87"/>
+<div class="flex justify-between font-label-mono text-[10px] text-outline px-1 mt-1">
+<span>50% Degradation Warning</span>
+<span>80% Service Threshold</span>
+<span>100% Factory Peak</span>
+</div>
+</div>
+<!-- Warranty & Physical Damage Controls -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Warranty Badges -->
+<div class="flex flex-col gap-space-2xs">
+<label class="font-label-mono text-label-mono text-on-surface-variant uppercase tracking-wider">Warranty Status</label>
+<div class="grid grid-cols-3 gap-1 bg-surface-container-lowest p-1 rounded-lg">
+<button class="warranty-badge py-2 px-1 text-center rounded font-label-mono text-[10px] text-on-surface-variant hover:text-on-surface transition-all" id="warr-active" onclick="selectWarranty('active')" type="button">Under 6 Mos</button>
+<button class="warranty-badge py-2 px-1 text-center rounded font-label-mono text-[10px] bg-surface-container-high text-secondary font-bold transition-all" id="warr-expired" onclick="selectWarranty('expired')" type="button">Expired</button>
+<button class="warranty-badge py-2 px-1 text-center rounded font-label-mono text-[10px] text-on-surface-variant hover:text-on-surface transition-all" id="warr-none" onclick="selectWarranty('none')" type="button">No Bill/Box</button>
+</div>
+</div>
+<!-- Screen Damage Toggle -->
+<div class="flex flex-col gap-space-2xs">
+<label class="font-label-mono text-label-mono text-on-surface-variant uppercase tracking-wider">Screen / Glass Damage</label>
+<div class="grid grid-cols-2 gap-1 bg-surface-container-lowest p-1 rounded-lg">
+<button class="damage-toggle py-2 text-center rounded font-label-mono text-label-mono bg-primary-container text-on-primary font-bold shadow-[0_0_8px_rgba(37,99,235,0.3)] transition-all" id="damage-no" onclick="selectDamage(false)" type="button">
+                  No (Flawless)
+                </button>
+<button class="damage-toggle py-2 text-center rounded font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface transition-all" id="damage-yes" onclick="selectDamage(true)" type="button">
+                  Yes (Cracked)
+                </button>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col sm:flex-row items-center gap-space-md pt-space-xs mt-space-2xs">
+<button class="w-full sm:flex-1 h-12 flex items-center justify-center gap-space-xs rounded-xl bg-primary-container text-on-primary font-headline-sm text-body-md font-semibold shadow-[0_0_24px_rgba(0,212,238,0.45)] hover:shadow-[0_0_36px_rgba(0,212,238,0.7)] hover:bg-inverse-primary transition-all" onclick="runPrediction()" type="button">
+<span class="material-symbols-outlined text-secondary text-[22px]">auto_awesome</span>
+<span>Calculate AI Valuation</span>
+</button>
+<button class="w-full sm:w-auto px-space-lg h-12 flex items-center justify-center gap-space-2xs rounded-xl bg-surface-container-high text-on-surface-variant hover:text-on-surface hover:bg-surface-variant transition-colors font-label-mono text-label-mono uppercase tracking-wider" onclick="resetTelemetryForm()" type="button">
+<span class="material-symbols-outlined text-[18px]">restart_alt</span>
+<span>Reset Parameters</span>
+</button>
+</div>
+</form>
+</div>
+<!-- RIGHT COLUMN: Active Valuation Result Interface -->
+<div class="lg:col-span-5 flex flex-col gap-space-md" id="resultContainer">
+<!-- Live Result Telemetry Badge Banner -->
+<div class="flex items-center justify-between p-space-md rounded-xl bg-surface-container-high shadow-md">
+<div class="flex items-center gap-space-sm">
+<span class="relative flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-secondary"></span>
+</span>
+<div class="flex flex-col">
+<span class="font-label-mono text-label-mono text-on-surface font-semibold uppercase">Valuation Complete (Simulated Demo Model)</span>
+<span class="font-label-mono text-[10px] text-outline">Apple iPhone 15 Pro • 256GB • Flawless • 87% Batt</span>
+</div>
+</div>
+<span class="font-label-mono text-[10px] text-secondary bg-surface-container-lowest px-2 py-1 rounded">JUST NOW</span>
+</div>
+<!-- Main Metric Price Card -->
+<div class="relative overflow-hidden bg-surface-container-low/90 backdrop-blur-xl p-space-lg md:p-space-xl rounded-xl shadow-xl flex flex-col gap-space-lg">
+<!-- Subtle Glow Accent inside card -->
+<div class="absolute -right-20 -top-20 w-44 h-44 bg-secondary-container/15 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-mono text-label-mono text-secondary uppercase tracking-widest">Target Valuation Benchmark</span>
+<div class="flex items-baseline gap-space-2xs mt-1">
+<span class="font-metric-xl text-metric-xl text-on-surface font-bold tracking-tight" id="benchmarkDisplay">₹74,500</span>
+<span class="font-label-mono text-label-mono text-outline">INR</span>
+</div>
+</div>
+<!-- AI Confidence Pill with mini ring gauge -->
+<div class="flex items-center gap-space-xs bg-surface-container px-3 py-1.5 rounded-full shadow-[0_0_12px_rgba(0,212,238,0.2)]">
+<svg class="w-5 h-5 -rotate-90 text-secondary" viewbox="0 0 36 36">
+<path class="text-surface-variant" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3.5"></path>
+<path class="text-secondary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="94.2, 100" stroke-linecap="round" stroke-width="3.5"></path>
+</svg>
+<div class="flex flex-col">
+<span class="font-label-mono text-[10px] font-bold text-secondary">94.2% CONFIDENCE</span>
+<span class="font-label-mono text-[8px] text-outline tracking-wider">HIGH RELIABILITY</span>
+</div>
+</div>
+</div>
+<!-- Estimated Price Range Spectrum -->
+<div class="flex flex-col gap-space-2xs bg-surface-container-lowest p-space-md rounded-xl">
+<div class="flex items-center justify-between">
+<span class="font-label-mono text-label-mono text-outline uppercase tracking-wider">Estimated Window</span>
+<span class="font-metric-md text-metric-md font-semibold text-secondary" id="rangeDisplay">₹72,400 – ₹76,800</span>
+</div>
+<!-- Price Spectrum Graphic representation -->
+<div class="relative w-full h-3 bg-surface-container-high rounded-full overflow-hidden mt-1">
+<div class="absolute left-[15%] right-[20%] h-full bg-gradient-to-r from-primary via-secondary to-primary-container rounded-full shadow-[0_0_10px_#00d4ee]"></div>
+<!-- Median indicator pin -->
+<div class="absolute left-[52%] top-0 bottom-0 w-1 bg-on-surface shadow-[0_0_6px_#fff]"></div>
+</div>
+<div class="flex justify-between font-label-mono text-[10px] text-outline mt-1">
+<span>Quick Liquidation (₹72.4k)</span>
+<span>Fair Market (₹74.5k)</span>
+<span>Collector/Pristine (₹76.8k)</span>
+</div>
+</div>
+<!-- Visual Price Distribution Bar Chart Graphic -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-mono text-label-mono text-on-surface-variant uppercase tracking-wider">Market Density Distribution (Indian Metros)</span>
+<span class="font-label-mono text-[10px] text-secondary">4,812 TRANSACTIONS</span>
+</div>
+<div class="h-20 w-full flex items-end gap-1.5 pt-2 px-1">
+<div class="flex-1 bg-surface-container-high rounded-t hover:bg-secondary/40 transition-all h-[15%]" title="Below ₹70k: 5%"></div>
+<div class="flex-1 bg-surface-container-high rounded-t hover:bg-secondary/40 transition-all h-[28%]" title="₹70k-₹72k: 12%"></div>
+<div class="flex-1 bg-primary/40 rounded-t hover:bg-secondary transition-all h-[56%]" title="₹72k-₹73k: 24%"></div>
+<div class="flex-1 bg-secondary rounded-t shadow-[0_0_10px_#00d4ee] h-[92%]" title="₹73k-₹75k (Peak): 39%"></div>
+<div class="flex-1 bg-primary-container rounded-t hover:bg-secondary transition-all h-[64%]" title="₹75k-₹76k: 28%"></div>
+<div class="flex-1 bg-surface-container-high rounded-t hover:bg-secondary/40 transition-all h-[34%]" title="₹76k-₹78k: 14%"></div>
+<div class="flex-1 bg-surface-container-high rounded-t hover:bg-secondary/40 transition-all h-[12%]" title="Above ₹78k: 4%"></div>
+</div>
+<div class="flex justify-between font-label-mono text-[9px] text-outline">
+<span>₹68,000</span>
+<span class="text-secondary font-bold">PEAK DEMAND: ₹74,200</span>
+<span>₹80,000</span>
+</div>
+</div>
+<!-- Price Factors Weight Breakdown -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-mono text-label-mono text-on-surface-variant uppercase tracking-wider">Algorithmic Factor Weights</span>
+<div class="space-y-2.5">
+<!-- Factor 1 -->
+<div>
+<div class="flex justify-between font-label-mono text-label-mono mb-1">
+<span class="text-on-surface">Brand Retention Factor</span>
+<span class="text-secondary font-bold">+32% Positive Weight</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 82%;"></div>
+</div>
+</div>
+<!-- Factor 2 -->
+<div>
+<div class="flex justify-between font-label-mono text-label-mono mb-1">
+<span class="text-on-surface">RAM &amp; Storage Tier</span>
+<span class="text-secondary font-bold">+22% Secondary Weight</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 65%;"></div>
+</div>
+</div>
+<!-- Factor 3 -->
+<div>
+<div class="flex justify-between font-label-mono text-label-mono mb-1">
+<span class="text-on-surface">Battery Health (87%)</span>
+<span class="text-error font-medium">-8% Normal Decay</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-error-container rounded-full" style="width: 25%;"></div>
+</div>
+</div>
+<!-- Factor 4 -->
+<div>
+<div class="flex justify-between font-label-mono text-label-mono mb-1">
+<span class="text-on-surface">Physical Cosmetic Grade: Flawless</span>
+<span class="text-secondary font-bold">+15% Premium</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container rounded-full" style="width: 48%;"></div>
+</div>
+</div>
+<!-- Factor 5 -->
+<div>
+<div class="flex justify-between font-label-mono text-label-mono mb-1">
+<span class="text-on-surface">Market Release Cycle (18 Mos)</span>
+<span class="text-outline font-medium">-18% Age Adjustment</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-outline-variant rounded-full" style="width: 38%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- AI Value Recommendation Box -->
+<div class="flex gap-space-sm p-space-md rounded-xl bg-surface-container-high/60 backdrop-blur-md">
+<div class="p-2 rounded-lg bg-surface-container self-start text-secondary">
+<span class="material-symbols-outlined text-[24px]">psychology</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-mono text-label-mono font-bold text-secondary uppercase tracking-wider">Neural Recommendation</span>
+<p class="font-body-md text-body-md text-on-surface">
+<strong>Strong Value Retention:</strong> This device has depreciated only 28% over 18 months, beating the smartphone market average by 7%. Optimal listing timing is within the next 45 days prior to flagship seasonal turnover.
+              </p>
+</div>
+</div>
+<!-- Action Bar Buttons -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-xs pt-space-xs">
+<button class="px-space-xs py-2.5 flex items-center justify-center gap-1.5 rounded-lg bg-surface-container text-on-surface-variant hover:text-secondary hover:bg-surface-variant transition-colors font-label-mono text-label-mono" onclick="triggerNotification('Comparison mode engaged')" type="button">
+<span class="material-symbols-outlined text-[16px]">compare_arrows</span>
+<span>Compare</span>
+</button>
+<button class="px-space-xs py-2.5 flex items-center justify-center gap-1.5 rounded-lg bg-surface-container text-on-surface-variant hover:text-secondary hover:bg-surface-variant transition-colors font-label-mono text-label-mono" onclick="triggerNotification('Generating PDF Telemetry Dossier...')" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+<span>PDF Report</span>
+</button>
+<button class="px-space-xs py-2.5 flex items-center justify-center gap-1.5 rounded-lg bg-surface-container-highest text-secondary hover:bg-primary-container hover:text-on-primary transition-all font-label-mono text-label-mono font-semibold" onclick="resetTelemetryForm()" type="button">
+<span class="material-symbols-outlined text-[16px]">refresh</span>
+<span>New Device</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Visual Device Mockup & Market Context Teaser -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg mt-space-2xl">
+<div class="flex flex-col gap-space-sm bg-surface-container-low p-space-lg rounded-xl shadow-md">
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="material-symbols-outlined text-[20px]">timeline</span>
+<span class="font-label-mono text-label-mono uppercase tracking-wider font-semibold">Price Volatility Index</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Expected variance over the next 90 days is stabilized under ±2.4%, offering an exceptionally safe selling corridor.
+        </p>
+<div class="w-full h-24 overflow-hidden rounded-lg mt-auto">
+<img class="w-full h-full object-cover" data-alt="High tech analytical line chart showing smartphone price trajectory stability over dark cosmic navy interface background with neon blue telemetry points and subtle grid lines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDB9Cb4zsACztKLVlQr25ktyK7rovLs_irQ7YiS-kT0Tqni0gr1oZFo65g4i_ghZZsHfNK9QWqG8iU7r2X0_JRWk-Ne9bDjekwXmiKYwg8vF6q3mi8yjkaMNmoDI0B31bhE78-uP9cKt1T8lnmZZOwA-cLpo5nYarlX7kqyME_tyRUkJiB4hAjXnTsYJVs-H3iDfJaKCBGbrhJi4jvKmGVhI9Z4FoujfA1bVoZxzUkM"/>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm bg-surface-container-low p-space-lg rounded-xl shadow-md">
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="material-symbols-outlined text-[20px]">storefront</span>
+<span class="font-label-mono text-label-mono uppercase tracking-wider font-semibold">Cross-Platform Arbitrage</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Cashify and OLX direct-to-consumer buyers currently yield a ₹3,200 premium over carrier trade-in programs for this spec.
+        </p>
+<div class="w-full h-24 overflow-hidden rounded-lg mt-auto">
+<img class="w-full h-full object-cover" data-alt="Futuristic holographic trading interface displaying smartphone market exchange rates and valuation arbitrage indicators on glowing obsidian screen." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIKGTjkIj62um2XMfTfDFsRtMP3HyIIlv4d-_0WddsNVx9Si2Oapw_kQ54eowqi9wFprizsrvJ8ZPjll1s9xuhEzEBtq6QQBBoqw4CAPOgSqRGnwrHKVOHIziwhzD-sHXUhX--YMl4HyDEGCEew2taTRFnAAPE18c_JtSpEw7rkPXxmidiw5UGza6emXTbrGYxZXi72d-bZ-5C0ayHpxE8xevBZy_Xnaw0bN3eVY0A"/>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm bg-surface-container-low p-space-lg rounded-xl shadow-md">
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="material-symbols-outlined text-[20px]">security</span>
+<span class="font-label-mono text-label-mono uppercase tracking-wider font-semibold">Diagnostic Guarantee</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Every algorithmic quotation is backed by verified serial telemetry from secondary electronic exchange registries.
+        </p>
+<div class="w-full h-24 overflow-hidden rounded-lg mt-auto">
+<img class="w-full h-full object-cover" data-alt="Macro perspective of luxury flagship smartphone glass back with subtle metallic cyan reflection and intricate sensor arrays in minimalist studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5xwq8u8qJn1HSntKYmUj5RlfJ4l66M0MGei92x46Rjnqv08Pd4h409ByI2Q4-7dlMQi8M4KJoQ_piR4Kt6iZ6g765cl_xc3coX2Y9HaykBskyJn5pVp6fZtLQQ9YsTHjnD7swzQODzN94JHsq-tVscCokev9xOTytLTgGeyEnIru5VFFHKMPrAS6WH2Dr_6j9qTRnmzLf9jwaxG5XHHoNoImfj6y_yFfR4wh82Ajr"/>
+</div>
+</div>
+</div>
+<!-- Session Prediction History Drawer -->
+<div class="mt-space-2xl bg-surface-container-lowest p-space-lg md:p-space-xl rounded-xl shadow-lg flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-xs pb-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[22px]">history</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Session Telemetry Audit Log</h3>
+<p class="font-label-mono text-[10px] text-outline">Temporary local cache of active queries in this browser session.</p>
+</div>
+</div>
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container-high text-outline hover:text-error hover:bg-surface-variant transition-colors font-label-mono text-label-mono flex items-center gap-1" onclick="clearAuditLog()" type="button">
+<span class="material-symbols-outlined text-[16px]">delete_sweep</span>
+<span>Clear History</span>
+</button>
+</div>
+<!-- History Table -->
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead>
+<tr class="bg-surface-container text-outline font-label-mono text-label-mono uppercase tracking-wider">
+<th class="py-3 px-space-md rounded-l-lg">Time</th>
+<th class="py-3 px-space-md">Device Hardware</th>
+<th class="py-3 px-space-md">Condition / Batt</th>
+<th class="py-3 px-space-md">Confidence</th>
+<th class="py-3 px-space-md text-right rounded-r-lg">Estimated Benchmark</th>
+</tr>
+</thead>
+<tbody id="auditTableBody">
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="py-3 px-space-md font-label-mono text-outline">14:02:18</td>
+<td class="py-3 px-space-md font-medium text-on-surface">Apple iPhone 15 Pro (256GB / 8GB)</td>
+<td class="py-3 px-space-md">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] bg-secondary/10 text-secondary">Flawless (87%)</span>
+</td>
+<td class="py-3 px-space-md font-metric-md text-secondary">94.2%</td>
+<td class="py-3 px-space-md text-right font-metric-md text-on-surface font-bold">₹74,500</td>
+</tr>
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="py-3 px-space-md font-label-mono text-outline">13:48:02</td>
+<td class="py-3 px-space-md font-medium text-on-surface">Samsung Galaxy S24 Ultra (512GB / 12GB)</td>
+<td class="py-3 px-space-md">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] bg-surface-container text-on-surface-variant">Good (92%)</span>
+</td>
+<td class="py-3 px-space-md font-metric-md text-secondary">91.8%</td>
+<td class="py-3 px-space-md text-right font-metric-md text-on-surface font-bold">₹88,200</td>
+</tr>
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="py-3 px-space-md font-label-mono text-outline">13:15:44</td>
+<td class="py-3 px-space-md font-medium text-on-surface">Google Pixel 8 Pro (128GB / 12GB)</td>
+<td class="py-3 px-space-md">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] bg-surface-container text-on-surface-variant">Fair (81%)</span>
+</td>
+<td class="py-3 px-space-md font-metric-md text-secondary">88.5%</td>
+<td class="py-3 px-space-md text-right font-metric-md text-on-surface font-bold">₹51,900</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- Notification Toast Container -->
+<div class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none bg-surface-container-highest px-space-lg py-space-sm rounded-xl shadow-[0_0_24px_rgba(0,212,238,0.3)] flex items-center gap-space-sm text-secondary font-label-mono text-label-mono" id="toastNotification">
+<span class="material-symbols-outlined text-[18px]">info</span>
+<span id="toastMessage">Notification</span>
+</div>
+<!-- Interactive Logic Script -->
+<script>
+    let activeState = {
+      mode: 'used',
+      ram: '8GB',
+      storage: '256GB',
+      year: '2023',
+      condition: 'excellent',
+      battery: 87,
+      warranty: 'expired',
+      damage: false
+    };
+
+    function switchMode(mode) {
+      activeState.mode = mode;
+      const tabs = ['new', 'used', 'future'];
+      tabs.forEach(t => {
+        const el = document.getElementById('tab-' + t);
+        if (t === mode) {
+          el.className = "relative flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded-lg font-label-mono text-label-mono font-bold text-on-secondary-fixed bg-surface-container-high shadow-[0_0_18px_rgba(0,212,238,0.25)] transition-all duration-200";
+        } else {
+          el.className = "relative flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded-lg font-label-mono text-label-mono text-on-surface-variant transition-all duration-200 hover:text-on-surface hover:bg-surface-container";
+        }
+      });
+      triggerNotification("Mode changed: " + mode.toUpperCase() + " TELEMETRY");
+      runPrediction();
+    }
+
+    function selectRam(ram) {
+      activeState.ram = ram;
+      document.querySelectorAll('.ram-pill').forEach(btn => {
+        if(btn.dataset.ram === ram) {
+          btn.className = "ram-pill py-2 text-center rounded font-label-mono text-label-mono bg-primary-container text-on-primary font-bold shadow-[0_0_8px_rgba(37,99,235,0.4)] transition-colors";
+        } else {
+          btn.className = "ram-pill py-2 text-center rounded font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface transition-colors";
+        }
+      });
+    }
+
+    function selectStorage(stg) {
+      activeState.storage = stg;
+      document.querySelectorAll('.storage-pill').forEach(btn => {
+        if(btn.dataset.storage === stg) {
+          btn.className = "storage-pill py-2 text-center rounded font-label-mono text-label-mono bg-primary-container text-on-primary font-bold shadow-[0_0_8px_rgba(37,99,235,0.4)] transition-colors";
+        } else {
+          btn.className = "storage-pill py-2 text-center rounded font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface transition-colors";
+        }
+      });
+    }
+
+    function selectYear(yr) {
+      activeState.year = yr;
+      document.querySelectorAll('.year-pill').forEach(btn => {
+        if(btn.dataset.year === yr) {
+          btn.className = "year-pill py-2 text-center rounded font-label-mono text-label-mono bg-surface-container-high text-secondary font-bold transition-colors";
+        } else {
+          btn.className = "year-pill py-2 text-center rounded font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface transition-colors";
+        }
+      });
+    }
+
+    function selectCondition(cond) {
+      activeState.condition = cond;
+      const conditions = ['excellent', 'good', 'fair', 'poor'];
+      conditions.forEach(c => {
+        const el = document.getElementById('cond-' + c);
+        if (c === cond) {
+          el.className = "condition-card flex flex-col p-space-sm bg-surface-container text-left rounded-lg shadow-[0_0_12px_rgba(0,212,238,0.2)] transition-all";
+          el.querySelector('.material-symbols-outlined, span[class*="rounded-full"]')?.remove();
+          const badge = document.createElement('span');
+          badge.className = "material-symbols-outlined text-[16px] text-secondary";
+          badge.textContent = "check_circle";
+          el.firstElementChild.appendChild(badge);
+        } else {
+          el.className = "condition-card flex flex-col p-space-sm bg-surface-container-lowest text-left rounded-lg transition-all hover:bg-surface-container";
+          el.querySelector('.material-symbols-outlined')?.remove();
+          if(!el.querySelector('.rounded-full')) {
+            const dot = document.createElement('span');
+            dot.className = "w-2 h-2 rounded-full bg-outline-variant";
+            el.firstElementChild.appendChild(dot);
+          }
+        }
+      });
+    }
+
+    function updateBattery(val) {
+      activeState.battery = parseInt(val);
+      document.getElementById('batteryValDisplay').textContent = val + '%';
+    }
+
+    function selectWarranty(w) {
+      activeState.warranty = w;
+      const arr = ['active', 'expired', 'none'];
+      arr.forEach(item => {
+        const btn = document.getElementById('warr-' + item);
+        if(item === w) {
+          btn.className = "warranty-badge py-2 px-1 text-center rounded font-label-mono text-[10px] bg-surface-container-high text-secondary font-bold transition-all";
+        } else {
+          btn.className = "warranty-badge py-2 px-1 text-center rounded font-label-mono text-[10px] text-on-surface-variant hover:text-on-surface transition-all";
+        }
+      });
+    }
+
+    function selectDamage(hasDamage) {
+      activeState.damage = hasDamage;
+      const noBtn = document.getElementById('damage-no');
+      const yesBtn = document.getElementById('damage-yes');
+      if (!hasDamage) {
+        noBtn.className = "damage-toggle py-2 text-center rounded font-label-mono text-label-mono bg-primary-container text-on-primary font-bold shadow-[0_0_8px_rgba(37,99,235,0.3)] transition-all";
+        yesBtn.className = "damage-toggle py-2 text-center rounded font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface transition-all";
+      } else {
+        yesBtn.className = "damage-toggle py-2 text-center rounded font-label-mono text-label-mono bg-error text-on-error font-bold shadow-[0_0_8px_rgba(255,180,171,0.3)] transition-all";
+        noBtn.className = "damage-toggle py-2 text-center rounded font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface transition-all";
+      }
+    }
+
+    function runPrediction() {
+      // Dynamic calculation engine for simulated results
+      const brand = document.getElementById('brandSelect').value;
+      const model = document.getElementById('modelSelect').value;
+      let baseVal = 70000;
+      
+      if (brand === 'Apple') baseVal = 74000;
+      else if (brand === 'Samsung') baseVal = 71000;
+      else if (brand === 'Google Pixel') baseVal = 52000;
+      else baseVal = 38000;
+
+      // Adjust for storage
+      if (activeState.storage === '512GB') baseVal += 6500;
+      if (activeState.storage === '1TB') baseVal += 12000;
+      if (activeState.storage === '128GB') baseVal -= 4000;
+
+      // Adjust for battery
+      if (activeState.battery < 80) baseVal -= 3500;
+      else if (activeState.battery > 92) baseVal += 2000;
+
+      // Adjust for condition
+      if (activeState.condition === 'poor') baseVal -= 12000;
+      else if (activeState.condition === 'fair') baseVal -= 6000;
+
+      // Damage penalty
+      if (activeState.damage) baseVal -= 9500;
+
+      const lower = Math.round((baseVal - 2200) / 100) * 100;
+      const upper = Math.round((baseVal + 2300) / 100) * 100;
+      const benchmark = Math.round(baseVal / 100) * 100;
+
+      document.getElementById('benchmarkDisplay').textContent = "₹" + benchmark.toLocaleString('en-IN');
+      document.getElementById('rangeDisplay').textContent = "₹" + lower.toLocaleString('en-IN') + " – ₹" + upper.toLocaleString('en-IN');
+
+      // Add to session log table
+      const tbody = document.getElementById('auditTableBody');
+      const row = document.createElement('tr');
+      row.className = "hover:bg-surface-container-high/40 transition-colors";
+      const now = new Date();
+      const timeStr = now.toTimeString().split(' ')[0];
+      row.innerHTML = `
+        <td class="py-3 px-space-md font-label-mono text-outline">${timeStr}</td>
+        <td class="py-3 px-space-md font-medium text-on-surface">${brand} ${model} (${activeState.storage} / ${activeState.ram})</td>
+        <td class="py-3 px-space-md">
+          <span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] bg-secondary/10 text-secondary">${activeState.condition.toUpperCase()} (${activeState.battery}%)</span>
+        </td>
+        <td class="py-3 px-space-md font-metric-md text-secondary">93.9%</td>
+        <td class="py-3 px-space-md text-right font-metric-md text-on-surface font-bold">₹${benchmark.toLocaleString('en-IN')}</td>
+      `;
+      tbody.prepend(row);
+
+      triggerNotification("Valuation refreshed: ₹" + benchmark.toLocaleString('en-IN'));
+    }
+
+    function resetTelemetryForm() {
+      selectRam('8GB');
+      selectStorage('256GB');
+      selectYear('2023');
+      selectCondition('excellent');
+      updateBattery(87);
+      document.getElementById('batterySlider').value = 87;
+      selectWarranty('expired');
+      selectDamage(false);
+      document.getElementById('brandSelect').value = 'Apple';
+      document.getElementById('modelSelect').value = 'iPhone 15 Pro';
+      document.getElementById('originalPriceInput').value = '1,29,900';
+      runPrediction();
+      triggerNotification("Parameters reset to benchmark defaults");
+    }
+
+    function clearAuditLog() {
+      const tbody = document.getElementById('auditTableBody');
+      tbody.innerHTML = `
+        <tr>
+          <td colspan="5" class="py-6 text-center font-label-mono text-outline">
+            Audit history cleared for current telemetry session.
+          </td>
+        </tr>
+      `;
+      triggerNotification("Session audit logs purged");
+    }
+
+    function triggerNotification(msg) {
+      const toast = document.getElementById('toastNotification');
+      const text = document.getElementById('toastMessage');
+      text.textContent = msg;
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+      setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 2400);
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest py-space-2xl shadow-[0_-1px_12px_rgba(0,0,0,0.5)]"><div class="w-full max-w-[1440px] mx-auto px-gutter md:px-gutter-desktop"><div class="grid grid-cols-1 md:grid-cols-12 gap-space-xl pb-space-xl"><div class="md:col-span-5 flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><img alt="PhoneSense AI Emblem" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1UzqCrV9rdYLJ0jcuGChUg-uyyQ008-Hn55Gbk559XYA2GdnbJU250bhXbj8cuFQGq5uHtisxEpBhV9AKj8Mrz-KSETnqWwGp2xPlOla_nZHVx4tkGIcw0YT-BYdu_zhRcJW6UhlIir5LdOMgnKNUSpIh4gCdJbLeKwsMwCya_SeEnqqQwEeG5jJos385Ab9sESaBiJtWFSbR4aObayd1Hx5m7M63n-2Fbw23xhF6-dNQ"/><span class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">PhoneSense AI</span></div><p class="text-on-surface-variant font-body-md text-body-md max-w-sm">Smarter Prices. Smarter Decisions. Advanced neural market intelligence forecasting smartphone dynamics in real time.</p></div><div class="md:col-span-7 flex flex-wrap gap-x-space-2xl gap-y-space-md justify-start md:justify-end items-center"><nav class="flex flex-wrap gap-x-space-lg gap-y-space-xs"><a class="text-on-surface-variant font-label-ui text-label-ui hover:text-secondary transition-colors" data-path="home" href="#">Home</a><a class="text-on-surface-variant font-label-ui text-label-ui hover:text-secondary transition-colors" data-path="ai-predictor" href="#">AI Predictor</a><a class="text-on-surface-variant font-label-ui text-label-ui hover:text-secondary transition-colors" data-path="explore-phones" href="#">Explore Phones</a><a class="text-on-surface-variant font-label-ui text-label-ui hover:text-secondary transition-colors" data-path="compare" href="#">Compare</a><a class="text-on-surface-variant font-label-ui text-label-ui hover:text-secondary transition-colors" data-path="price-trends" href="#">Price Trends</a><a class="text-on-surface-variant font-label-ui text-label-ui hover:text-secondary transition-colors" data-path="about" href="#">About</a></nav></div></div><div class="pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-sm text-center md:text-left"><p class="text-outline font-label-mono text-label-mono max-w-xl">All prices and predictions shown in demo mode are illustrative estimates and may differ from actual market prices.</p><p class="text-outline font-label-mono text-label-mono shrink-0">© 2026 PhoneSense AI. All rights reserved.</p></div></div></footer></body></html>
