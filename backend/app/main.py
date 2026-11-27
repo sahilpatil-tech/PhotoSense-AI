@@ -1,17 +1,24 @@
 import os
 import logging
+from pathlib import Path
 from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import RedirectResponse
 from dotenv import load_dotenv
 
+# Explicitly load backend/.env using stable path
+_BACKEND_DIR = Path(__file__).resolve().parent.parent
+_ENV_FILE = _BACKEND_DIR / ".env"
+if _ENV_FILE.is_file():
+    load_dotenv(dotenv_path=_ENV_FILE)
+else:
+    load_dotenv()
+
 from app.database.connection import connect_to_mongo, close_mongo_connection
 from app.services.phone_service import seed_database_if_empty
 from app.services.prediction_service import load_ml_models
 from app.routes import health, phones, predict, compare, trends, predictions
-
-load_dotenv()
 
 # Configure logging
 logging.basicConfig(
