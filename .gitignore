@@ -1,0 +1,5 @@
+# Dependencies are installed from package-lock.json for each platform
+node_modules/
+
+# Local environment files can hold credentials
+.env
